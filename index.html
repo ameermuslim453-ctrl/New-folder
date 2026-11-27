@@ -6,7 +6,11 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
     />
-    <title>ITMS Messenger — Luxury Liquid Glass | Ameer Muslim</title>
+    <meta
+      name="google-site-verification"
+      content="WfYQocH_33dPMOnLy6egHAIUF7pYFR4NPsWlaafdeqk"
+    />
+    <title>ITMS Messenger — 3D Liquid Glass Edition | Ameer Muslim</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -15,16 +19,16 @@
     />
     <style>
       :root {
-        /* Luxury Liquid Dark (Deep Sapphire + Specular Glass) */
+        /* 3D Liquid Dark Theme */
         --bg-base: #050811;
-        --orb-1: rgba(14, 165, 233, 0.28);
-        --orb-2: rgba(99, 102, 241, 0.24);
+        --orb-1: rgba(14, 165, 233, 0.25);
+        --orb-2: rgba(236, 72, 153, 0.2);
         --orb-3: rgba(16, 185, 129, 0.18);
-        --glass-bg: rgba(13, 19, 33, 0.66);
-        --glass-card: rgba(24, 34, 56, 0.56);
-        --glass-header: rgba(10, 15, 28, 0.78);
-        --glass-border: rgba(255, 255, 255, 0.15);
-        --glass-specular: rgba(255, 255, 255, 0.28);
+        --glass-bg: rgba(12, 18, 32, 0.62);
+        --glass-card: rgba(24, 34, 56, 0.5);
+        --glass-header: rgba(10, 15, 28, 0.72);
+        --glass-border: rgba(255, 255, 255, 0.16);
+        --glass-specular: rgba(255, 255, 255, 0.34);
         --glass-highlight: rgba(255, 255, 255, 0.08);
         --text-primary: #f8fafc;
         --text-secondary: #94a3b8;
@@ -35,13 +39,18 @@
           #3b82f6 50%,
           #6366f1 100%
         );
+        /* True Transparent 3D Glass Message Bubbles */
         --sent-bubble: linear-gradient(
           135deg,
-          rgba(14, 165, 233, 0.78) 0%,
-          rgba(59, 130, 246, 0.85) 100%
+          rgba(14, 165, 233, 0.24) 0%,
+          rgba(99, 102, 241, 0.28) 100%
         );
-        --recv-bubble: rgba(26, 36, 58, 0.72);
-        --input-bg: rgba(12, 18, 32, 0.74);
+        --recv-bubble: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.12) 0%,
+          rgba(255, 255, 255, 0.05) 100%
+        );
+        --input-bg: rgba(12, 18, 32, 0.68);
         --danger: #fb7185;
         --success: #34d399;
         --shadow-glass:
@@ -51,12 +60,12 @@
 
       [data-theme="light"] {
         --bg-base: #e6eef8;
-        --orb-1: rgba(59, 130, 246, 0.26);
-        --orb-2: rgba(14, 165, 233, 0.24);
+        --orb-1: rgba(59, 130, 246, 0.25);
+        --orb-2: rgba(236, 72, 153, 0.2);
         --orb-3: rgba(16, 185, 129, 0.18);
-        --glass-bg: rgba(255, 255, 255, 0.68);
-        --glass-card: rgba(255, 255, 255, 0.62);
-        --glass-header: rgba(248, 250, 252, 0.82);
+        --glass-bg: rgba(255, 255, 255, 0.64);
+        --glass-card: rgba(255, 255, 255, 0.56);
+        --glass-header: rgba(248, 250, 252, 0.78);
         --glass-border: rgba(255, 255, 255, 0.9);
         --glass-specular: rgba(255, 255, 255, 1);
         --glass-highlight: rgba(59, 130, 246, 0.08);
@@ -66,11 +75,15 @@
         --accent-grad: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
         --sent-bubble: linear-gradient(
           135deg,
-          rgba(2, 132, 199, 0.88) 0%,
-          rgba(37, 99, 235, 0.92) 100%
+          rgba(2, 132, 199, 0.26) 0%,
+          rgba(37, 99, 235, 0.3) 100%
         );
-        --recv-bubble: rgba(255, 255, 255, 0.86);
-        --input-bg: rgba(241, 245, 249, 0.88);
+        --recv-bubble: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.55) 0%,
+          rgba(255, 255, 255, 0.32) 100%
+        );
+        --input-bg: rgba(241, 245, 249, 0.85);
         --shadow-glass:
           0 20px 50px rgba(15, 23, 42, 0.12), inset 0 1.5px 1px #ffffff;
       }
@@ -80,11 +93,11 @@
         --orb-1: rgba(148, 163, 184, 0.22);
         --orb-2: rgba(56, 189, 248, 0.18);
         --orb-3: rgba(167, 139, 250, 0.16);
-        --glass-bg: rgba(34, 37, 44, 0.68);
-        --glass-card: rgba(48, 52, 62, 0.58);
-        --glass-header: rgba(28, 30, 36, 0.8);
-        --glass-border: rgba(255, 255, 255, 0.14);
-        --glass-specular: rgba(255, 255, 255, 0.22);
+        --glass-bg: rgba(34, 37, 44, 0.64);
+        --glass-card: rgba(48, 52, 62, 0.54);
+        --glass-header: rgba(28, 30, 36, 0.78);
+        --glass-border: rgba(255, 255, 255, 0.15);
+        --glass-specular: rgba(255, 255, 255, 0.25);
         --glass-highlight: rgba(255, 255, 255, 0.07);
         --text-primary: #f8fafc;
         --text-secondary: #9ca3af;
@@ -92,11 +105,15 @@
         --accent-grad: linear-gradient(135deg, #475569 0%, #1e293b 100%);
         --sent-bubble: linear-gradient(
           135deg,
-          rgba(71, 85, 105, 0.85) 0%,
-          rgba(30, 41, 59, 0.92) 100%
+          rgba(56, 189, 248, 0.22) 0%,
+          rgba(99, 102, 241, 0.24) 100%
         );
-        --recv-bubble: rgba(52, 56, 66, 0.78);
-        --input-bg: rgba(24, 26, 31, 0.8);
+        --recv-bubble: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.12) 0%,
+          rgba(255, 255, 255, 0.06) 100%
+        );
+        --input-bg: rgba(24, 26, 31, 0.78);
         --shadow-glass:
           0 22px 55px rgba(0, 0, 0, 0.5), inset 0 1px 1px var(--glass-specular);
       }
@@ -104,13 +121,13 @@
       [data-theme="amoled"] {
         --bg-base: #000000;
         --orb-1: rgba(45, 212, 191, 0.18);
-        --orb-2: rgba(56, 189, 248, 0.18);
+        --orb-2: rgba(236, 72, 153, 0.16);
         --orb-3: rgba(168, 85, 247, 0.15);
-        --glass-bg: rgba(10, 11, 14, 0.74);
-        --glass-card: rgba(20, 22, 28, 0.64);
-        --glass-header: rgba(6, 7, 9, 0.86);
-        --glass-border: rgba(255, 255, 255, 0.13);
-        --glass-specular: rgba(255, 255, 255, 0.22);
+        --glass-bg: rgba(10, 11, 14, 0.7);
+        --glass-card: rgba(20, 22, 28, 0.6);
+        --glass-header: rgba(6, 7, 9, 0.82);
+        --glass-border: rgba(255, 255, 255, 0.14);
+        --glass-specular: rgba(255, 255, 255, 0.26);
         --glass-highlight: rgba(45, 212, 191, 0.08);
         --text-primary: #ffffff;
         --text-secondary: #94a3b8;
@@ -118,16 +135,20 @@
         --accent-grad: linear-gradient(135deg, #14b8a6 0%, #0284c7 100%);
         --sent-bubble: linear-gradient(
           135deg,
-          rgba(20, 184, 166, 0.8) 0%,
-          rgba(2, 132, 199, 0.86) 100%
+          rgba(45, 212, 191, 0.22) 0%,
+          rgba(2, 132, 199, 0.26) 100%
         );
-        --recv-bubble: rgba(24, 25, 30, 0.82);
-        --input-bg: rgba(15, 16, 20, 0.86);
+        --recv-bubble: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.1) 0%,
+          rgba(255, 255, 255, 0.04) 100%
+        );
+        --input-bg: rgba(15, 16, 20, 0.82);
         --shadow-glass:
           0 24px 60px rgba(0, 0, 0, 0.9), inset 0 1px 1px var(--glass-specular);
       }
 
-      /* Gulzar Nastaliq + Plus Jakarta Sans Bilingual Typography */
+      /* Refined Compact Gulzar + Plus Jakarta Sans Typography */
       * {
         box-sizing: border-box;
         margin: 0;
@@ -145,9 +166,9 @@
         font-family: "Plus Jakarta Sans", "Gulzar", serif;
         unicode-bidi: plaintext;
         text-align: start;
-        line-height: 1.95;
-        font-size: 16.5px;
-        letter-spacing: 0.15px;
+        line-height: 1.75;
+        font-size: 14.5px;
+        letter-spacing: 0.1px;
       }
 
       html,
@@ -209,11 +230,11 @@
         }
       }
 
-      /* Luxury Specular Liquid Glass Panel */
+      /* 3D Specular Liquid Glass Panel */
       .glass-panel {
         background: var(--glass-bg);
-        backdrop-filter: blur(28px) saturate(185%);
-        -webkit-backdrop-filter: blur(28px) saturate(185%);
+        backdrop-filter: blur(28px) saturate(190%);
+        -webkit-backdrop-filter: blur(28px) saturate(190%);
         border: 1px solid var(--glass-border);
         box-shadow: var(--shadow-glass);
       }
@@ -225,10 +246,10 @@
         color: #fff;
         font-weight: 600;
         cursor: pointer;
-        font-size: 14.5px;
+        font-size: 14px;
         padding: 10px 16px;
         box-shadow:
-          inset 0 1px 0 rgba(255, 255, 255, 0.32),
+          inset 0 1px 0 rgba(255, 255, 255, 0.35),
           0 6px 18px rgba(14, 165, 233, 0.25);
         transition:
           transform 0.22s var(--ios-spring),
@@ -246,9 +267,9 @@
         background: var(--glass-card);
         color: var(--text-primary);
         border: 1px solid var(--glass-border);
-        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
         padding: 7px 12px;
-        font-size: 13.5px;
+        font-size: 13px;
         border-radius: 12px;
       }
       .glass-pill-btn:hover {
@@ -258,13 +279,13 @@
       input,
       select {
         width: 100%;
-        padding: 11px 15px;
+        padding: 10px 14px;
         margin: 6px 0;
         border-radius: 14px;
         border: 1px solid var(--glass-border);
         background: var(--input-bg);
         color: var(--text-primary);
-        font-size: 15.5px;
+        font-size: 14.5px;
         outline: none;
         box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.18);
       }
@@ -273,34 +294,37 @@
         box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16);
       }
 
-      /* Login & PIN Screens */
+      /* Full-Blur Privacy Login Overlay (Hides Background Completely) */
       #login-screen {
         position: fixed;
         inset: 0;
         display: flex;
         justify-content: center;
         align-items: center;
-        z-index: 100;
+        z-index: 200;
         padding: 20px;
         overflow-y: auto;
+        background: rgba(5, 8, 17, 0.78);
+        backdrop-filter: blur(34px) saturate(160%);
+        -webkit-backdrop-filter: blur(34px) saturate(160%);
       }
       .login-box {
         width: 100%;
-        max-width: 385px;
+        max-width: 380px;
         padding: 28px 24px;
         border-radius: 28px;
         text-align: center;
       }
       .brand-logo {
-        width: 60px;
-        height: 60px;
+        width: 58px;
+        height: 58px;
         margin: 0 auto 12px;
         border-radius: 18px;
         background: var(--accent-grad);
         display: flex;
         align-items: center;
         justify-content: center;
-        font-size: 27px;
+        font-size: 26px;
         color: #fff;
         box-shadow:
           0 10px 28px rgba(14, 165, 233, 0.35),
@@ -308,15 +332,15 @@
       }
       #login-status {
         margin-top: 10px;
-        font-size: 14.5px;
+        font-size: 14px;
         color: #fbbf24;
-        min-height: 22px;
+        min-height: 20px;
       }
       .owner-tag {
         margin-top: 16px;
         padding-top: 12px;
         border-top: 1px solid var(--glass-border);
-        font-size: 14px;
+        font-size: 13.5px;
         color: var(--text-secondary);
       }
       .owner-tag span {
@@ -333,10 +357,10 @@
         align-items: center;
         padding: 20px;
         background: rgba(5, 8, 17, 0.88);
-        backdrop-filter: blur(28px);
+        backdrop-filter: blur(32px);
       }
 
-      /* Main App Layout */
+      /* Main App Wrapper (Hidden until Authenticated) */
       .app-wrapper {
         position: relative;
         z-index: 10;
@@ -346,7 +370,7 @@
         height: 100dvh;
         margin: 0 auto;
         padding: 12px;
-        display: flex;
+        display: none;
       }
       .container {
         width: 100%;
@@ -380,8 +404,8 @@
       }
 
       .avatar-circle {
-        width: 42px;
-        height: 42px;
+        width: 40px;
+        height: 40px;
         border-radius: 50%;
         background: var(--accent-grad);
         color: #fff;
@@ -389,7 +413,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        font-size: 16px;
+        font-size: 15px;
         text-transform: uppercase;
         flex-shrink: 0;
         overflow: hidden;
@@ -424,14 +448,15 @@
       }
       .search-box input {
         margin: 0;
-        padding: 9px 13px;
+        padding: 8px 12px;
         border-radius: 12px;
-        font-size: 14.5px;
+        font-size: 13.5px;
       }
       .search-box button {
-        padding: 9px 14px;
+        padding: 8px 13px;
         border-radius: 12px;
         white-space: nowrap;
+        font-size: 13.5px;
       }
 
       .contact-list {
@@ -441,7 +466,7 @@
         padding: 8px;
       }
       .contact-item {
-        padding: 11px 13px;
+        padding: 10px 12px;
         margin-bottom: 6px;
         border-radius: 16px;
         cursor: pointer;
@@ -457,15 +482,15 @@
       .contact-item.active {
         background: var(--glass-card);
         border-color: var(--glass-border);
-        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
       }
       .contact-meta {
         display: flex;
         align-items: center;
-        gap: 11px;
+        gap: 10px;
       }
       .contact-last-msg {
-        font-size: 13.5px;
+        font-size: 12.5px;
         color: var(--text-secondary);
         max-width: 155px;
         white-space: nowrap;
@@ -473,8 +498,8 @@
         text-overflow: ellipsis;
       }
       .online-dot {
-        width: 9px;
-        height: 9px;
+        width: 8px;
+        height: 8px;
         border-radius: 50%;
         background: var(--success);
         box-shadow: 0 0 8px var(--success);
@@ -483,12 +508,12 @@
       .sidebar-footer {
         padding: 9px;
         text-align: center;
-        font-size: 11.5px;
+        font-size: 11px;
         color: var(--text-secondary);
         border-top: 1px solid var(--glass-border);
       }
 
-      /* Chat Area with Visible Live Animated Aurora & Floating Particles */
+      /* Chat Area with Multicolor Real-Motion 3D Elements */
       .chat-area {
         width: 66%;
         display: flex;
@@ -496,17 +521,6 @@
         height: 100%;
         position: relative;
         overflow: hidden;
-        background:
-          radial-gradient(
-            circle at 20% 20%,
-            rgba(14, 165, 233, 0.08),
-            transparent 50%
-          ),
-          radial-gradient(
-            circle at 80% 80%,
-            rgba(99, 102, 241, 0.08),
-            transparent 50%
-          );
       }
 
       .chat-live-canvas {
@@ -517,137 +531,184 @@
         overflow: hidden;
         transition: opacity 0.4s ease;
       }
-      .chat-live-canvas.paused-anim .chat-wave,
-      .chat-live-canvas.paused-anim .sparkle {
+      .chat-live-canvas.paused-anim .color-orb,
+      .chat-live-canvas.paused-anim .float-gem {
         animation-play-state: paused !important;
         opacity: 0.15;
       }
 
-      /* Clearly Visible Soft Moving Aurora Blobs */
-      .chat-wave {
+      /* Vivid Multicolor Moving 3D Orbs (Refract & Blur behind Glass Messages) */
+      .color-orb {
         position: absolute;
         border-radius: 50%;
-        filter: blur(45px);
+        filter: blur(26px);
         will-change: transform;
       }
-      .cw-1 {
-        width: 280px;
-        height: 280px;
+      .co-pink {
+        width: 190px;
+        height: 190px;
         background: radial-gradient(
           circle,
-          rgba(56, 189, 248, 0.26) 0%,
-          transparent 72%
-        );
-        top: 12%;
-        left: 10%;
-        animation: auroraMove1 11s infinite alternate ease-in-out !important;
-      }
-      .cw-2 {
-        width: 310px;
-        height: 310px;
-        background: radial-gradient(
-          circle,
-          rgba(45, 212, 191, 0.22) 0%,
-          transparent 72%
-        );
-        bottom: 14%;
-        right: 10%;
-        animation: auroraMove2 14s infinite alternate ease-in-out !important;
-      }
-      .cw-3 {
-        width: 230px;
-        height: 230px;
-        background: radial-gradient(
-          circle,
-          rgba(139, 92, 246, 0.2) 0%,
-          transparent 72%
-        );
-        top: 45%;
-        left: 42%;
-        animation: auroraMove1 16s infinite alternate-reverse ease-in-out !important;
-      }
-
-      /* Soft Floating Luminous Particles */
-      .sparkle {
-        position: absolute;
-        border-radius: 50%;
-        background: radial-gradient(
-          circle,
-          rgba(255, 255, 255, 0.65) 0%,
-          rgba(56, 189, 248, 0.25) 60%,
+          rgba(236, 72, 153, 0.55) 0%,
+          rgba(244, 63, 94, 0.15) 70%,
           transparent 100%
         );
-        box-shadow: 0 0 12px rgba(56, 189, 248, 0.45);
-        animation: floatParticle 9s infinite ease-in-out !important;
+        top: 14%;
+        left: 12%;
+        animation: orbitPath1 12s infinite alternate ease-in-out !important;
       }
-      .sp-1 {
-        width: 8px;
-        height: 8px;
-        top: 75%;
-        left: 18%;
-        animation-duration: 8s !important;
+      .co-gold {
+        width: 175px;
+        height: 175px;
+        background: radial-gradient(
+          circle,
+          rgba(245, 158, 11, 0.5) 0%,
+          rgba(251, 191, 36, 0.14) 70%,
+          transparent 100%
+        );
+        top: 48%;
+        right: 14%;
+        animation: orbitPath2 14s infinite alternate ease-in-out !important;
       }
-      .sp-2 {
-        width: 11px;
-        height: 11px;
-        top: 65%;
-        left: 72%;
-        animation-duration: 11s !important;
+      .co-cyan {
+        width: 210px;
+        height: 210px;
+        background: radial-gradient(
+          circle,
+          rgba(6, 182, 212, 0.52) 0%,
+          rgba(59, 130, 246, 0.15) 70%,
+          transparent 100%
+        );
+        bottom: 12%;
+        left: 26%;
+        animation: orbitPath3 15s infinite alternate ease-in-out !important;
+      }
+      .co-purple {
+        width: 165px;
+        height: 165px;
+        background: radial-gradient(
+          circle,
+          rgba(168, 85, 247, 0.52) 0%,
+          rgba(99, 102, 241, 0.15) 70%,
+          transparent 100%
+        );
+        top: 26%;
+        right: 32%;
+        animation: orbitPath1 17s infinite alternate-reverse ease-in-out !important;
+      }
+      .co-emerald {
+        width: 155px;
+        height: 155px;
+        background: radial-gradient(
+          circle,
+          rgba(16, 185, 129, 0.48) 0%,
+          rgba(52, 211, 153, 0.14) 70%,
+          transparent 100%
+        );
+        bottom: 28%;
+        left: 8%;
+        animation: orbitPath2 13s infinite alternate-reverse ease-in-out !important;
+      }
+
+      /* Crisp 3D Luminous Glass Spheres Moving Through Chat */
+      .float-gem {
+        position: absolute;
+        border-radius: 50%;
+        box-shadow:
+          inset 0 2px 4px rgba(255, 255, 255, 0.75),
+          0 8px 20px rgba(0, 0, 0, 0.25);
+        animation: gemDrift 11s infinite ease-in-out !important;
+      }
+      .fg-1 {
+        width: 22px;
+        height: 22px;
+        background: linear-gradient(135deg, #f472b6, #db2777);
+        top: 22%;
+        left: 30%;
+        animation-duration: 10s !important;
+      }
+      .fg-2 {
+        width: 28px;
+        height: 28px;
+        background: linear-gradient(135deg, #38bdf8, #2563eb);
+        top: 58%;
+        left: 62%;
+        animation-duration: 13s !important;
         animation-delay: -3s !important;
       }
-      .sp-3 {
-        width: 7px;
-        height: 7px;
-        top: 82%;
-        left: 48%;
+      .fg-3 {
+        width: 18px;
+        height: 18px;
+        background: linear-gradient(135deg, #fbbf24, #d97706);
+        top: 74%;
+        left: 22%;
         animation-duration: 9.5s !important;
         animation-delay: -5s !important;
       }
-      .sp-4 {
-        width: 10px;
-        height: 10px;
-        top: 55%;
-        left: 28%;
+      .fg-4 {
+        width: 24px;
+        height: 24px;
+        background: linear-gradient(135deg, #34d399, #059669);
+        top: 38%;
+        left: 76%;
         animation-duration: 12s !important;
         animation-delay: -2s !important;
       }
-      .sp-5 {
-        width: 6px;
-        height: 6px;
-        top: 70%;
-        left: 84%;
-        animation-duration: 7.5s !important;
+      .fg-5 {
+        width: 20px;
+        height: 20px;
+        background: linear-gradient(135deg, #c084fc, #7c3aed);
+        top: 68%;
+        left: 44%;
+        animation-duration: 11.5s !important;
         animation-delay: -4s !important;
       }
 
-      @keyframes auroraMove1 {
+      @keyframes orbitPath1 {
         0% {
           transform: translate(0, 0) scale(1);
         }
+        50% {
+          transform: translate(95px, 65px) scale(1.14);
+        }
         100% {
-          transform: translate(65px, 45px) scale(1.16);
+          transform: translate(30px, 125px) scale(0.95);
         }
       }
-      @keyframes auroraMove2 {
+      @keyframes orbitPath2 {
         0% {
           transform: translate(0, 0) scale(1.05);
         }
+        50% {
+          transform: translate(-105px, -55px) scale(0.92);
+        }
         100% {
-          transform: translate(-65px, -45px) scale(0.92);
+          transform: translate(-45px, 75px) scale(1.12);
         }
       }
-      @keyframes floatParticle {
+      @keyframes orbitPath3 {
         0% {
-          transform: translateY(0) translateX(0) scale(0.8);
-          opacity: 0.2;
+          transform: translate(0, 0) scale(0.96);
         }
         50% {
-          transform: translateY(-90px) translateX(22px) scale(1.2);
-          opacity: 0.85;
+          transform: translate(85px, -85px) scale(1.15);
         }
         100% {
-          transform: translateY(-180px) translateX(-15px) scale(0.7);
-          opacity: 0.15;
+          transform: translate(-65px, -40px) scale(1.02);
+        }
+      }
+      @keyframes gemDrift {
+        0% {
+          transform: translate(0, 0) rotate(0deg);
+        }
+        33% {
+          transform: translate(65px, -55px) rotate(120deg);
+        }
+        66% {
+          transform: translate(-45px, -95px) rotate(240deg);
+        }
+        100% {
+          transform: translate(0, 0) rotate(360deg);
         }
       }
 
@@ -660,7 +721,7 @@
       }
 
       .chat-header {
-        padding: 12px 17px;
+        padding: 11px 16px;
         background: var(--glass-header);
         backdrop-filter: blur(22px);
         -webkit-backdrop-filter: blur(22px);
@@ -689,15 +750,15 @@
         gap: 10px;
       }
 
-      /* Luxury Specular Liquid Glass Message Bubbles */
+      /* Pure 3D Transparent iPhone Liquid Glass Message Bubbles */
       .msg {
         max-width: 78%;
-        padding: 10px 15px;
+        padding: 9px 14px;
         border-radius: 20px;
         word-wrap: break-word;
         animation: msgPop 0.28s var(--ios-spring);
-        backdrop-filter: blur(22px) saturate(180%);
-        -webkit-backdrop-filter: blur(22px) saturate(180%);
+        backdrop-filter: blur(24px) saturate(200%);
+        -webkit-backdrop-filter: blur(24px) saturate(200%);
         position: relative;
         cursor: pointer;
         user-select: text;
@@ -714,48 +775,54 @@
       }
       .msg.sent {
         background: var(--sent-bubble);
-        color: #ffffff;
+        color: var(--text-primary);
         align-self: flex-end;
         border-bottom-right-radius: 6px;
-        border: 1px solid rgba(255, 255, 255, 0.26);
+        border: 1px solid rgba(255, 255, 255, 0.34);
         box-shadow:
-          0 8px 24px rgba(14, 165, 233, 0.24),
-          inset 0 1px 1px rgba(255, 255, 255, 0.35);
+          0 10px 28px rgba(0, 0, 0, 0.22),
+          inset 0 1.5px 1.5px rgba(255, 255, 255, 0.48),
+          inset 0 -2px 6px rgba(14, 165, 233, 0.22);
       }
       .msg.received {
         background: var(--recv-bubble);
         color: var(--text-primary);
         align-self: flex-start;
         border-bottom-left-radius: 6px;
-        border: 1px solid var(--glass-border);
+        border: 1px solid rgba(255, 255, 255, 0.24);
         box-shadow:
-          0 8px 24px rgba(0, 0, 0, 0.18),
-          inset 0 1px 1px rgba(255, 255, 255, 0.16);
+          0 10px 28px rgba(0, 0, 0, 0.2),
+          inset 0 1.5px 1.5px rgba(255, 255, 255, 0.35),
+          inset 0 -2px 6px rgba(0, 0, 0, 0.14);
       }
       .msg-body {
         display: block;
         font-family: "Plus Jakarta Sans", "Gulzar", serif;
         unicode-bidi: plaintext;
         text-align: start;
-        line-height: 1.95;
-        font-size: 16.5px;
+        line-height: 1.75;
+        font-size: 14.5px;
         white-space: pre-wrap;
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+      }
+      [data-theme="light"] .msg-body {
+        text-shadow: 0 1px 1px rgba(255, 255, 255, 0.65);
       }
       .msg-footer {
         display: flex;
         justify-content: flex-end;
         align-items: center;
-        gap: 8px;
-        margin-top: 3px;
+        gap: 7px;
+        margin-top: 2px;
         direction: ltr;
       }
       .msg-time {
-        font-size: 10px;
-        opacity: 0.75;
+        font-size: 9.5px;
+        opacity: 0.78;
         font-family: "Plus Jakarta Sans", sans-serif;
       }
       .msg-heart {
-        font-size: 12px;
+        font-size: 11.5px;
         animation: heartPop 0.3s var(--ios-spring);
       }
       @keyframes heartPop {
@@ -778,8 +845,8 @@
       }
 
       .input-area {
-        padding: 10px 14px;
-        padding-bottom: max(11px, env(safe-area-inset-bottom));
+        padding: 9px 13px;
+        padding-bottom: max(10px, env(safe-area-inset-bottom));
         background: var(--glass-header);
         backdrop-filter: blur(22px);
         -webkit-backdrop-filter: blur(22px);
@@ -792,9 +859,9 @@
       .input-area input[type="text"] {
         margin: 0;
         flex: 1;
-        padding: 10px 16px;
+        padding: 9px 15px;
         border-radius: 22px;
-        font-size: 16px;
+        font-size: 14px;
         font-family: "Plus Jakarta Sans", "Gulzar", serif;
         unicode-bidi: plaintext;
         text-align: start;
@@ -803,15 +870,15 @@
         background: var(--glass-card);
         color: var(--text-primary);
         border: 1px solid var(--glass-border);
-        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
-        width: 41px;
-        height: 41px;
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+        width: 39px;
+        height: 39px;
         padding: 0;
         border-radius: 50%;
         display: flex;
         align-items: center;
         justify-content: center;
-        font-size: 16px;
+        font-size: 15px;
         flex-shrink: 0;
       }
       .icon-btn.recording {
@@ -825,7 +892,7 @@
         background: var(--glass-card);
         color: var(--accent);
         padding: 7px 14px;
-        font-size: 13.5px;
+        font-size: 13px;
         text-align: center;
         border-bottom: 1px solid var(--glass-border);
       }
@@ -835,8 +902,8 @@
         display: none;
         position: fixed;
         inset: 0;
-        background: rgba(0, 0, 0, 0.62);
-        backdrop-filter: blur(18px);
+        background: rgba(0, 0, 0, 0.65);
+        backdrop-filter: blur(20px);
         z-index: 300;
         justify-content: center;
         align-items: center;
@@ -845,7 +912,7 @@
       }
       .modal-card {
         width: 100%;
-        max-width: 465px;
+        max-width: 460px;
         max-height: 88dvh;
         overflow-y: auto;
         padding: 22px;
@@ -867,7 +934,7 @@
         margin-bottom: 11px;
       }
       .setting-section h4 {
-        font-size: 13.5px;
+        font-size: 13px;
         color: var(--accent);
         margin-bottom: 9px;
       }
@@ -877,8 +944,8 @@
         gap: 13px;
       }
       .dp-preview-large {
-        width: 64px;
-        height: 64px;
+        width: 62px;
+        height: 62px;
         border-radius: 50%;
         background: var(--accent-grad);
         display: flex;
@@ -908,7 +975,7 @@
         border: 1px solid var(--glass-border);
         background: var(--input-bg);
         color: var(--text-primary);
-        font-size: 13.5px;
+        font-size: 13px;
         text-align: center;
         cursor: pointer;
       }
@@ -921,7 +988,7 @@
         justify-content: space-between;
         align-items: center;
         padding: 7px 0;
-        font-size: 14px;
+        font-size: 13.5px;
       }
       .ios-switch {
         position: relative;
@@ -990,14 +1057,14 @@
         color: #fff;
         padding: 13px 26px;
         border-radius: 18px;
-        font-size: 15px;
+        font-size: 14.5px;
       }
       .btn-reject {
         background: var(--danger);
         color: #fff;
         padding: 13px 26px;
         border-radius: 18px;
-        font-size: 15px;
+        font-size: 14.5px;
       }
       #call-modal video {
         width: 320px;
@@ -1057,7 +1124,7 @@
         <h2 class="gulzar-bidi">اسکرین لاک (Privacy Lock)</h2>
         <p
           style="
-            font-size: 14.5px;
+            font-size: 14px;
             color: var(--text-secondary);
             margin: 8px 0 14px;
           "
@@ -1076,12 +1143,12 @@
         </button>
         <div
           id="pin-error"
-          style="color: var(--danger); font-size: 13.5px; margin-top: 8px"
+          style="color: var(--danger); font-size: 13px; margin-top: 8px"
         ></div>
       </div>
     </div>
 
-    <!-- Login Screen -->
+    <!-- Full-Blur Login Screen -->
     <div id="login-screen">
       <div class="login-box glass-panel">
         <div
@@ -1099,11 +1166,11 @@
           </button>
         </div>
         <div class="brand-logo">💬</div>
-        <h2 id="txt-title" style="font-size: 24px">ITMS میسنجر</h2>
+        <h2 id="txt-title" style="font-size: 23px">ITMS میسنجر</h2>
         <p
           id="txt-sub"
           style="
-            font-size: 14.5px;
+            font-size: 14px;
             color: var(--text-secondary);
             margin-bottom: 12px;
           "
@@ -1113,14 +1180,16 @@
         <input
           type="text"
           id="my-username"
-          placeholder="یوزر نیم (مثلاً: ameer)"
+          placeholder="یوزر نیم درج کریں"
           autocapitalize="none"
           autocorrect="off"
+          autocomplete="off"
         />
         <input
           type="password"
           id="my-password"
-          placeholder="پاس ورڈ (Password)"
+          placeholder="پاس ورڈ درج کریں"
+          autocomplete="off"
         />
         <button
           onclick="startApp()"
@@ -1141,7 +1210,7 @@
             font-weight: 700;
           "
         >
-          ⚡ ڈائریکٹ ڈیمو کھولیں (Preview Design)
+          ⚡ ڈائریکٹ ڈیمو کھولیں (Preview)
         </button>
         <div id="login-status"></div>
         <div class="owner-tag">
@@ -1150,8 +1219,8 @@
       </div>
     </div>
 
-    <!-- Main App -->
-    <div class="app-wrapper">
+    <!-- Main App (Hidden until Authenticated) -->
+    <div class="app-wrapper" id="app-wrapper">
       <div class="container glass-panel" id="main-container">
         <!-- Sidebar -->
         <div class="sidebar">
@@ -1163,15 +1232,13 @@
                 onclick="document.getElementById('dp-file-input').click()"
                 title="پروفائل تصویر (DP) تبدیل کریں"
               >
-                A
+                ?
               </div>
               <div>
-                <strong id="display-my-id" style="font-size: 15.5px"
-                  >ameer</strong
-                >
+                <strong id="display-my-id" style="font-size: 15px"></strong>
                 <div
                   style="
-                    font-size: 11.5px;
+                    font-size: 11px;
                     color: var(--success);
                     display: flex;
                     align-items: center;
@@ -1198,19 +1265,266 @@
               </button>
               <button
                 class="icon-btn"
-                style="width: 36px; height: 36px"
+                style="width: 35px; height: 35px"
                 onclick="openSettingsModal()"
                 title="Settings & Privacy"
               >
-                ⚙️
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="1em"
+                  height="1em"
+                  viewBox="0 0 24 24"
+                >
+                  <title>settings</title>
+                  <g fill="none">
+                    <defs>
+                      <radialGradient
+                        id="SVGYwvTGcsJ"
+                        cx=".34"
+                        cy=".26"
+                        r=".92"
+                      >
+                        <stop offset="0" stop-color="#fff" stop-opacity=".58" />
+                        <stop
+                          offset=".38"
+                          stop-color="#fff"
+                          stop-opacity=".06"
+                        />
+                        <stop
+                          offset=".7"
+                          stop-color="#1d2130"
+                          stop-opacity="0"
+                        />
+                        <stop
+                          offset="1"
+                          stop-color="#1d2130"
+                          stop-opacity=".26"
+                        />
+                      </radialGradient>
+                    </defs>
+                    <path
+                      fill="#1d2130"
+                      fill-opacity=".06"
+                      d="M3.29 20.77a9.06 1.63 0 1 0 18.12 0a9.06 1.63 0 1 0-18.12 0"
+                      class="wm-shadow"
+                    />
+                    <path
+                      fill="#1d2130"
+                      fill-opacity=".08"
+                      d="M5.1 20.77a7.25 1.3 0 1 0 14.5 0a7.25 1.3 0 1 0-14.5 0"
+                      class="wm-shadow"
+                    />
+                    <path
+                      fill="#1d2130"
+                      fill-opacity=".11"
+                      d="M7.1 20.77a5.25.95 0 1 0 10.51 0a5.25.95 0 1 0-10.51 0"
+                      class="wm-shadow"
+                    />
+                    <path
+                      fill="#8f99a8"
+                      d="M14.5 9.91v.73l.12.5v-.73zm-.21-.47v.73l.21.47v-.73zm0 0c-.32-.45-.62-.81-1.12-1.05a2.67 2.67 0 0 0-3.27.76c-.51.66-.54 1.36-.54 2.17c.09-.54.2-1 .54-1.44c.76-.99 2.15-1.31 3.27-.76c.5.24.8.6 1.12 1.05zm4.17-1.05l.39.06v.73l-.39-.06zm1.19-2.8v.73l-1.38 2.2v-.73zm-4.76-1.06l.32-.25v.73l-.32.25zm-5.2-.62v.73l-.05.39V4.3zM4.35 5.59l1.42 2.28v.73L4.35 6.32zm.92 2.51l.19.33v.73l-.19-.33zm-2.33 4.41l2.52.58v.73l-2.52-.58zm2.33.91l.25.55v.73l-.25-.55zm.25.55l.25-.32v.73l-.25.32zm-1.17 1.96l2.48 2.48l2.2-1.38v.73l-2.2 1.38l-2.48-2.48zm4.68 1.1l.09.36v.73l-.09-.36zm.09.36l.57.22v.73l-.57-.22zm.52-.17l.61 2.6v.73l-.61-2.6zm.61 2.6h3.5l.61-2.6c0 1.62.06.49-.61 3.33h-3.5zm4.06-2.21l.57-.22l.09-.36l2.2 1.38l2.48-2.48v.73l-2.48 2.48l-2.2-1.38l-.09.36l-.57.22zm3.96-3.88l.36-.09l.22-.57c0 .93.09.5-.22 1.3l-.36.09zm.19-.61l2.6-.61v.73l-2.6.61z"
+                      class="wm-k"
+                    />
+                    <path
+                      fill="#1d2130"
+                      fill-opacity=".32"
+                      d="M14.29 9.44c-.32-.45-.62-.81-1.12-1.05a2.67 2.67 0 0 0-3.27.76c-.51.66-.54 1.36-.54 2.17c.09-.54.2-1 .54-1.44c.76-.99 2.15-1.31 3.27-.76c.5.24.8.6 1.12 1.05zm4.17-1.05l.39.06v.73l-.39-.06zm1.19-2.8v.73l-1.38 2.2v-.73zm-4.76-1.06l.32-.25v.73l-.32.25zm-5.2-.62v.73l-.05.39V4.3zM4.35 5.59l1.42 2.28v.73L4.35 6.32zm.92 2.51l.19.33v.73l-.19-.33zm-2.33 4.41l2.52.58v.73l-2.52-.58zm2.58 1.46l.25-.32v.73l-.25.32zm-1.17 1.96l2.48 2.48l2.2-1.38v.73l-2.2 1.38l-2.48-2.48zm4.77 1.46l.57.22v.73l-.57-.22zm1.13 2.43h3.5l.61-2.6c0 1.62.06.49-.61 3.33h-3.5zm4.06-2.21l.57-.22l.09-.36l2.2 1.38l2.48-2.48v.73l-2.48 2.48l-2.2-1.38l-.09.36l-.57.22zm3.96-3.88l.36-.09l.22-.57c0 .93.09.5-.22 1.3l-.36.09zm.19-.61l2.6-.61v.73l-2.6.61z"
+                      class="wm-k"
+                    />
+                    <path
+                      fill="#1d2130"
+                      fill-opacity=".22"
+                      d="M14.29 9.44v.73l.21.47v-.73zm-9.02 3.98l.25.55v.73l-.25-.55z"
+                      class="wm-k"
+                    />
+                    <path
+                      fill="#1d2130"
+                      fill-opacity=".11"
+                      d="M14.5 9.91v.73l.12.5v-.73zm-5.47 7.12l.09.36v.73l-.09-.36zm.61.19l.61 2.6v.73l-.61-2.6z"
+                      class="wm-k"
+                    />
+                    <path
+                      fill="#8f99a8"
+                      fill-rule="evenodd"
+                      d="M14.64 10.93c-.02-.45.01-.58-.14-1.02c-.36-1.08-1.26-1.61-2.33-1.79c-.45.02-.58-.01-1.02.14c-1.08.36-1.61 1.26-1.79 2.33c.02.45-.01.58.14 1.02c.36 1.08 1.26 1.61 2.33 1.79c.45-.02.58.01 1.02-.14c1.08-.36 1.61-1.26 1.79-2.33m6.42 1.58v-3.5l-2.6-.62l.39.06l-.22-.57l-.36-.09l1.38-2.2l-2.48-2.48l-2.28 1.42l.32-.25l-.55-.25l-.33.19l-.58-2.52h-3.5l-.61 2.6l.05-.39l-.57.22l-.09.36l-2.2-1.38l-2.48 2.48l1.42 2.28l-.25-.32l-.25.55l.19.33l-2.52.58v3.5l2.52.58l-.19.33l.25.55l.25-.32l-1.42 2.28l2.48 2.48l2.2-1.38l.09.36l.57.22l-.05-.39l.61 2.6h3.5l.61-2.6l-.05.39l.57-.22l.09-.36l2.2 1.38l2.48-2.48l-1.38-2.2l.36-.09l.22-.57l-.39.05z"
+                      class="wm-k"
+                    />
+                    <path
+                      fill="url(#SVGYwvTGcsJ)"
+                      fill-rule="evenodd"
+                      d="M14.64 10.93c-.02-.45.01-.58-.14-1.02c-.36-1.08-1.26-1.61-2.33-1.79c-.45.02-.58-.01-1.02.14c-1.08.36-1.61 1.26-1.79 2.33c.02.45-.01.58.14 1.02c.36 1.08 1.26 1.61 2.33 1.79c.45-.02.58.01 1.02-.14c1.08-.36 1.61-1.26 1.79-2.33m6.42 1.58v-3.5l-2.6-.62l.39.06l-.22-.57l-.36-.09l1.38-2.2l-2.48-2.48l-2.28 1.42l.32-.25l-.55-.25l-.33.19l-.58-2.52h-3.5l-.61 2.6l.05-.39l-.57.22l-.09.36l-2.2-1.38l-2.48 2.48l1.42 2.28l-.25-.32l-.25.55l.19.33l-2.52.58v3.5l2.52.58l-.19.33l.25.55l.25-.32l-1.42 2.28l2.48 2.48l2.2-1.38l.09.36l.57.22l-.05-.39l.61 2.6h3.5l.61-2.6l-.05.39l.57-.22l.09-.36l2.2 1.38l2.48-2.48l-1.38-2.2l.36-.09l.22-.57l-.39.05z"
+                      class="wm-k"
+                    />
+                    <path
+                      stroke="#fff"
+                      stroke-linejoin="round"
+                      stroke-opacity=".19"
+                      stroke-width=".57"
+                      d="m14.93 10.92l-.15-1.08m-4.54 3.26l.44.28m4.42-8.83l-.56-.25m-5.66.44l-2.2-1.38m2.63 13.6l.09.36m.51-.17l.62 2.6"
+                      class="wm-shine"
+                    />
+                    <path
+                      stroke="#fff"
+                      stroke-linejoin="round"
+                      stroke-opacity=".38"
+                      stroke-width=".57"
+                      d="m10.73 13.4l1.05.28m3.06-2.19l.08-.51m6.07-1.69l-2.6-.62m.17-.51l-.36-.09m-7.67-6.3l-.62 2.6M9.4 4.2l-.09.36M3.23 9.01v3.5m11.42 4.75l-.05.39"
+                      class="wm-shine"
+                    />
+                    <path
+                      stroke="#fff"
+                      stroke-linejoin="round"
+                      stroke-opacity=".57"
+                      stroke-width=".57"
+                      d="M11.84 13.69c.97-.04 1.84-.33 2.47-1.12c.31-.41.33-.55.51-1.02m2.5-8.19l-2.28 1.41m-.24-.49l-.32.19m-.73-2.48h-3.5m-.46 2.19l-.57.22M7.03 3.31L4.56 5.79m1.23 1.87l-.25.56m-.01.49l-2.52.58m2.7 3.95l-.19.32m.49.24L4.6 16.08m14.29-2.73l-.39.06"
+                      class="wm-shine"
+                    />
+                    <path
+                      stroke="#1d2130"
+                      stroke-linejoin="round"
+                      stroke-opacity=".14"
+                      stroke-width=".57"
+                      d="m14.52 9.27l-.3-.42m-4.74 3.4l.3.42M4.6 5.44l1.41 2.28h-.72m.23.24l.19.32m13.69 7.8l-1.38-2.2"
+                      class="wm-k"
+                    />
+                    <path
+                      stroke="#1d2130"
+                      stroke-linejoin="round"
+                      stroke-opacity=".27"
+                      stroke-width=".57"
+                      d="m14.18 8.81l-.37-.36m-4.58 3.28l.22.47m9.13-3.65l-.22-.57m-13.8 7.75l2.47 2.47"
+                      class="wm-k"
+                    />
+                    <path
+                      stroke="#1d2130"
+                      stroke-linejoin="round"
+                      stroke-opacity=".41"
+                      stroke-width=".57"
+                      d="M13.76 8.42c-.49-.31-.95-.54-1.54-.58c-1.38-.11-2.67.8-3.04 2.13c-.17.6-.1 1.12.04 1.7m11.55.84v-3.5m-2.27-.9l.39.05m-.87-.52l1.38-2.2M14.72 4.3l.32-.25m-.99.24l-.58-2.53m-4.12 2.5l.05-.39m-6.39 8.36l2.52.58m-.24.99l.25-.32m1.14 4.68l2.2-1.38m.34.34l.57.22l-.44-.08m.9 2.27h3.5l.34-2.38m.12.19l.57-.22l-.09-.16l2.63 1.2l2.12-2.43m-1.24-2.28l.36-.09l.02-.39m-.19-.12l2.6-.62"
+                      class="wm-k"
+                    />
+                    <path
+                      fill="#5bb8e8"
+                      d="M14.5 9.62v.31l.12.5v-.3zm-.21-.47v.3l.21.48v-.31zm0 0c-.32-.44-.62-.8-1.12-1.05c-1.84-.91-3.81.55-3.81 2.5c.09-.54.2-.99.54-1.43c.76-.99 2.15-1.32 3.27-.77c.5.25.8.61 1.12 1.05zm-5.75 2.01v.3l.2.67v-.31zm-.07-.69l.07.99v-.3zm7.06 0c-.12 1.2-.53 2.24-1.57 2.94c-.52.34-.69.35-1.27.52c-.61.06-.77.12-1.38 0c-1.23-.24-2-1.05-2.57-2.11v.31c.57 1.06 1.34 1.86 2.57 2.1c.61.13.77.06 1.38 0c1.34-.4 2.53-1.28 2.77-2.77c.02-.33.04-.66.07-.99"
+                      class="wm-a"
+                    />
+                    <path
+                      fill="#1d2130"
+                      fill-opacity=".32"
+                      d="M14.29 9.15c-.32-.44-.62-.8-1.12-1.05c-1.84-.91-3.81.55-3.81 2.5c.09-.54.2-.99.54-1.43c.76-.99 2.15-1.32 3.27-.77c.5.25.8.61 1.12 1.05zm1.24 1.32c-.12 1.2-.53 2.24-1.57 2.94c-.52.34-.69.35-1.27.52c-.61.06-.77.12-1.38 0c-1.23-.24-2-1.05-2.57-2.11v.31c.57 1.06 1.34 1.86 2.57 2.1c.61.13.77.06 1.38 0c1.34-.4 2.53-1.28 2.77-2.77c.02-.33.04-.66.07-.99"
+                      class="wm-a"
+                    />
+                    <path
+                      fill="#1d2130"
+                      fill-opacity=".22"
+                      d="M14.29 9.15v.3l.21.48v-.31z"
+                      class="wm-a"
+                    />
+                    <path
+                      fill="#1d2130"
+                      fill-opacity=".11"
+                      d="M14.5 9.62v.31l.12.5v-.3zm-5.96 1.54v.3l.2.67v-.31z"
+                      class="wm-a"
+                    />
+                    <path
+                      fill="#1d2130"
+                      fill-opacity=".26"
+                      d="M14.76 11.17c-.02-.46.01-.58-.14-1.02c-.36-1.08-1.26-1.62-2.33-1.79c-.45.01-.58-.02-1.02.13c-1.08.37-1.61 1.27-1.79 2.33c.02.46-.01.59.14 1.03c.36 1.07 1.26 1.61 2.33 1.78c.45-.01.58.02 1.02-.13c1.08-.37 1.61-1.27 1.79-2.33m.82.51c-.18.59-.18.76-.53 1.27c-.84 1.27-2.18 1.65-3.62 1.5c-.58-.17-.75-.18-1.27-.52c-1.26-.84-1.64-2.19-1.5-3.62c.18-.59.18-.76.53-1.27c.84-1.26 2.18-1.64 3.62-1.5c.58.17.75.18 1.27.52c1.26.85 1.64 2.19 1.5 3.62"
+                      class="wm-k"
+                    />
+                    <path
+                      fill="#5bb8e8"
+                      fill-rule="evenodd"
+                      d="M14.64 10.65c-.02-.46.01-.59-.14-1.03c-.36-1.07-1.26-1.61-2.33-1.79c-.45.02-.58-.01-1.02.14c-1.08.36-1.61 1.26-1.79 2.33c.02.46-.01.58.14 1.02c.36 1.08 1.26 1.62 2.33 1.79c.45-.01.58.02 1.02-.13c1.08-.37 1.61-1.27 1.79-2.33m.82.51c-.18.59-.18.76-.53 1.27c-.84 1.26-2.18 1.64-3.62 1.5c-.58-.17-.75-.18-1.27-.52c-1.26-.85-1.64-2.19-1.5-3.62c.18-.59.18-.76.53-1.28c.84-1.26 2.18-1.64 3.62-1.49c.58.17.75.18 1.27.52c1.26.84 1.64 2.19 1.5 3.62"
+                      class="wm-a"
+                    />
+                    <path
+                      fill="url(#SVGYwvTGcsJ)"
+                      fill-rule="evenodd"
+                      d="M14.64 10.65c-.02-.46.01-.59-.14-1.03c-.36-1.07-1.26-1.61-2.33-1.79c-.45.02-.58-.01-1.02.14c-1.08.36-1.61 1.26-1.79 2.33c.02.46-.01.58.14 1.02c.36 1.08 1.26 1.62 2.33 1.79c.45-.01.58.02 1.02-.13c1.08-.37 1.61-1.27 1.79-2.33m.82.51c-.18.59-.18.76-.53 1.27c-.84 1.26-2.18 1.64-3.62 1.5c-.58-.17-.75-.18-1.27-.52c-1.26-.85-1.64-2.19-1.5-3.62c.18-.59.18-.76.53-1.28c.84-1.26 2.18-1.64 3.62-1.49c.58.17.75.18 1.27.52c1.26.84 1.64 2.19 1.5 3.62"
+                      class="wm-a"
+                    />
+                    <path
+                      stroke="#fff"
+                      stroke-linejoin="round"
+                      stroke-opacity=".19"
+                      stroke-width=".37"
+                      d="m14.82 10.64l-.14-1.06m-4.39 3.15l.44.27m-2-1.86l-.07-.68m4.6-3.08l.61.33"
+                      class="wm-a"
+                    />
+                    <path
+                      stroke="#fff"
+                      stroke-linejoin="round"
+                      stroke-opacity=".38"
+                      stroke-width=".37"
+                      d="m10.76 13.02l1.04.28m2.94-2.11l.08-.51m-6.16-.19c.09-.9 0-.47.26-1.31m3.06-2.05c.91.09.47 0 1.32.26"
+                      class="wm-a"
+                    />
+                    <path
+                      stroke="#fff"
+                      stroke-linejoin="round"
+                      stroke-opacity=".57"
+                      stroke-width=".37"
+                      d="M11.83 13.3c1.44-.05 2.38-.74 2.9-2.08M8.91 9.21c.1-.2.21-.4.32-.61c.66-.98 1.66-1.36 2.79-1.47"
+                      class="wm-a"
+                    />
+                    <path
+                      stroke="#1d2130"
+                      stroke-linejoin="round"
+                      stroke-opacity=".14"
+                      stroke-width=".37"
+                      d="m14.44 9.04l-.3-.42M9.56 11.9l.3.43m-.21.52l-.44-.53m5.14-4.22l.44.53"
+                      class="wm-a"
+                    />
+                    <path
+                      stroke="#1d2130"
+                      stroke-linejoin="round"
+                      stroke-opacity=".27"
+                      stroke-width=".37"
+                      d="m14.12 8.6l-.38-.36M9.33 11.4l.21.47m.62 1.39l-.54-.44m5.15-4.22c.43.8.26.39.51 1.24"
+                      class="wm-a"
+                    />
+                    <path
+                      stroke="#1d2130"
+                      stroke-linejoin="round"
+                      stroke-opacity=".41"
+                      stroke-width=".37"
+                      d="M13.71 8.22c-.48-.3-.93-.53-1.51-.57a2.87 2.87 0 0 0-2.93 2.07c-.16.58-.08 1.08.05 1.65m5.96-.26c-.17.57-.17.74-.51 1.24a3.38 3.38 0 0 1-3.44 1.4c-.57-.12-.69-.23-1.2-.51m5.14-3.44c.09.91.1.46 0 1.34"
+                      class="wm-a"
+                    />
+                    <path
+                      fill="#1d2130"
+                      fill-opacity=".62"
+                      d="M13.74 10.47c-.14.95-.61 1.59-1.61 1.74c-.81-.06-1.53-.36-1.79-1.22c-.03-.17-.05-.34-.08-.52c.08-1.01.67-1.52 1.61-1.73c.78.06 1.28.26 1.7.98c.13.23.13.5.17.75"
+                      class="wm-a"
+                    />
+                    <path
+                      fill="#5bb8e8"
+                      fill-opacity=".5"
+                      d="M13.69 10.8c-.22-.78-.58-1.09-1.3-1.37c-.18-.01-.35-.03-.52-.04c-.84.06-1.33.64-1.56 1.39c.11.76.63 1.13 1.3 1.39c.82.06 1.56-.13 1.96-.94z"
+                      class="wm-a"
+                    />
+                  </g>
+                </svg>
               </button>
               <button
                 class="icon-btn"
-                style="width: 36px; height: 36px; color: var(--danger)"
+                style="width: 35px; height: 35px; color: --var(--danger)"
                 onclick="logout()"
                 title="Logout"
               >
-                ⏻
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="1em"
+                  height="1em"
+                  viewBox="0 0 24 24"
+                >
+                  <title>power</title>
+                  <path
+                    fill="currentColor"
+                    d="m16.56 5.44l-1.45 1.45A5.97 5.97 0 0 1 18 12a6 6 0 0 1-6 6a6 6 0 0 1-6-6c0-2.17 1.16-4.06 2.88-5.12L7.44 5.44A7.96 7.96 0 0 0 4 12a8 8 0 0 0 8 8a8 8 0 0 0 8-8c0-2.72-1.36-5.12-3.44-6.56M13 3h-2v10h2"
+                  />
+                </svg>
               </button>
             </div>
           </div>
@@ -1229,23 +1543,25 @@
           <div class="contact-list" id="contact-list"></div>
 
           <div class="sidebar-footer">
-            Gulzar Luxury Glass • Owned by
+            3D Liquid Glass • Owned by
             <strong style="color: var(--accent)">Ameer Muslim</strong>
           </div>
         </div>
 
         <!-- Chat Area -->
         <div class="chat-area">
-          <!-- Visible Soft Live Aurora + Floating Light Particles -->
+          <!-- Multicolor Real-Motion 3D Elements (Visible & Refracted Behind Transparent Glass Messages) -->
           <div class="chat-live-canvas" id="chat-live-canvas">
-            <div class="chat-wave cw-1"></div>
-            <div class="chat-wave cw-2"></div>
-            <div class="chat-wave cw-3"></div>
-            <span class="sparkle sp-1"></span>
-            <span class="sparkle sp-2"></span>
-            <span class="sparkle sp-3"></span>
-            <span class="sparkle sp-4"></span>
-            <span class="sparkle sp-5"></span>
+            <div class="color-orb co-pink"></div>
+            <div class="color-orb co-gold"></div>
+            <div class="color-orb co-cyan"></div>
+            <div class="color-orb co-purple"></div>
+            <div class="color-orb co-emerald"></div>
+            <span class="float-gem fg-1"></span>
+            <span class="float-gem fg-2"></span>
+            <span class="float-gem fg-3"></span>
+            <span class="float-gem fg-4"></span>
+            <span class="float-gem fg-5"></span>
           </div>
 
           <div class="chat-header">
@@ -1255,8 +1571,8 @@
                 class="avatar-circle"
                 id="chat-avatar"
                 style="
-                  width: 38px;
-                  height: 38px;
+                  width: 36px;
+                  height: 36px;
                   font-size: 14px;
                   margin-right: 10px;
                   display: none;
@@ -1265,12 +1581,12 @@
                 ?
               </div>
               <div>
-                <strong id="chat-with" style="font-size: 17.5px; display: block"
+                <strong id="chat-with" style="font-size: 16.5px; display: block"
                   >کوئی چیٹ منتخب نہیں ہے</strong
                 >
                 <span
                   id="chat-subtitle"
-                  style="font-size: 11px; color: var(--text-secondary)"
+                  style="font-size: 10.5px; color: var(--text-secondary)"
                   >Double-tap any message to ❤️</span
                 >
               </div>
@@ -1330,13 +1646,13 @@
               type="text"
               id="msg-input"
               dir="auto"
-              placeholder="گلزار نستعلیق یا English میں میسج لکھیں..."
+              placeholder="میسج لکھیں"
               onkeypress="handleInputKey(event)"
             />
             <button
               onclick="sendText()"
               id="txt-send"
-              style="border-radius: 20px; padding: 10px 18px"
+              style="border-radius: 20px; padding: 9px 17px"
             >
               بھیجیں
             </button>
@@ -1349,7 +1665,7 @@
     <div id="settings-modal" class="modal-overlay">
       <div class="modal-card glass-panel">
         <div class="modal-header">
-          <h3 style="font-size: 18.5px">⚙️ سیٹنگز، تھیم اور پرائیویسی</h3>
+          <h3 style="font-size: 17.5px">⚙️ سیٹنگز، تھیم اور پرائیویسی</h3>
           <button class="glass-pill-btn" onclick="closeSettingsModal()">
             ✕ بند کریں
           </button>
@@ -1358,13 +1674,12 @@
         <div class="setting-section">
           <h4>🖼️ پروفائل تصویر (Profile DP)</h4>
           <div class="dp-editor-box">
-            <div class="dp-preview-large" id="settings-dp-preview">A</div>
+            <div class="dp-preview-large" id="settings-dp-preview">?</div>
             <div style="flex: 1">
               <strong
                 id="settings-dp-name"
-                style="display: block; font-size: 15.5px; margin-bottom: 6px"
-                >ameer</strong
-              >
+                style="display: block; font-size: 15px; margin-bottom: 6px"
+              ></strong>
               <div style="display: flex; gap: 8px; flex-wrap: wrap">
                 <button
                   class="glass-pill-btn"
@@ -1383,18 +1698,14 @@
               </div>
               <div
                 id="dp-status-msg"
-                style="
-                  font-size: 12.5px;
-                  color: var(--success);
-                  margin-top: 5px;
-                "
+                style="font-size: 12px; color: var(--success); margin-top: 5px"
               ></div>
             </div>
           </div>
         </div>
 
         <div class="setting-section">
-          <h4>🎨 لیکوئڈ گلاس تھیمز اور لائیو بیک گراؤنڈ</h4>
+          <h4>🎨 3D لیکوئڈ گلاس تھیمز اور رنگین موشن</h4>
           <div class="theme-grid">
             <div class="theme-chip" id="th-dark" onclick="setTheme('dark')">
               🌌 Sapphire Dark
@@ -1410,7 +1721,7 @@
             </div>
           </div>
           <div class="toggle-row" style="margin-top: 8px">
-            <span>چیٹ لائیو اینیمیشن اور ذرات (Particles)</span>
+            <span>رنگ برنگے 3D موشن ایلیمنٹس</span>
             <input
               type="checkbox"
               class="ios-switch"
@@ -1432,7 +1743,7 @@
           <div class="toggle-row">
             <div>
               <strong>Smart Low-Data Mode</strong>
-              <div style="font-size: 12px; color: var(--text-secondary)">
+              <div style="font-size: 11.5px; color: var(--text-secondary)">
                 انٹرنیٹ کی کھپت 80% تک کم رکھتا ہے
               </div>
             </div>
@@ -1447,7 +1758,7 @@
           <div class="toggle-row">
             <div>
               <strong>Auto-Trim Old Messages</strong>
-              <div style="font-size: 12px; color: var(--text-secondary)">
+              <div style="font-size: 11.5px; color: var(--text-secondary)">
                 میموری بچانے کے لیے آخری 100 میسجز رکھے
               </div>
             </div>
@@ -1469,7 +1780,7 @@
           >
             <span
               id="storage-info"
-              style="font-size: 12.5px; color: var(--text-secondary)"
+              style="font-size: 12px; color: var(--text-secondary)"
               >میموری چیک ہو رہی ہے...</span
             >
             <button
@@ -1532,7 +1843,7 @@
     <div id="admin-modal" class="modal-overlay">
       <div class="modal-card glass-panel">
         <div class="modal-header">
-          <h3 style="color: var(--accent); font-size: 18.5px">
+          <h3 style="color: var(--accent); font-size: 17.5px">
             👑 ایڈمن پینل (امیر مسلم)
           </h3>
           <button
@@ -1563,7 +1874,7 @@
         <div
           id="admin-sync-status"
           style="
-            font-size: 13.5px;
+            font-size: 13px;
             color: var(--success);
             margin-bottom: 8px;
             text-align: center;
@@ -1577,12 +1888,12 @@
     <div id="incoming-call-modal">
       <div
         class="brand-logo"
-        style="width: 70px; height: 70px; font-size: 32px"
+        style="width: 68px; height: 68px; font-size: 30px"
       >
         📞
       </div>
       <h2 style="color: var(--accent); margin-bottom: 6px">کال آ رہی ہے...</h2>
-      <p id="caller-name" style="font-size: 20px; font-weight: 700"></p>
+      <p id="caller-name" style="font-size: 19px; font-weight: 700"></p>
       <div class="call-actions">
         <button class="btn-accept" onclick="acceptIncomingCall()">
           اٹھائیں (Accept)
@@ -1657,7 +1968,7 @@
           searchPh: "ممبر کا یوزر نیم لکھیں...",
           connect: "رابطہ",
           noChat: "کوئی چیٹ منتخب نہیں ہے",
-          msgPh: "گلزار نستعلیق یا English میں میسج لکھیں...",
+          msgPh: "میسج لکھیں",
           send: "بھیجیں",
           unavailable: "یہ ممبر فہرست میں شامل نہیں ہے!",
           confirmDel: "کیا آپ واقعی یہ پوری چیٹ ڈیلیٹ کرنا چاہتے ہیں؟",
@@ -1671,7 +1982,7 @@
           searchPh: "Enter member username...",
           connect: "Connect",
           noChat: "No chat selected",
-          msgPh: "Type in English or Urdu...",
+          msgPh: "میسج لکھیں",
           send: "Send",
           unavailable: "Member is not in the authorized list!",
           confirmDel: "Are you sure you want to delete this entire chat?",
@@ -1926,12 +2237,13 @@
       window.onload = async () => {
         applyLangUI();
         applyChatAnimState();
+        // Always keep login inputs blank on load so no account appears pre-logged-in
+        document.getElementById("my-username").value = "";
+        document.getElementById("my-password").value = "";
+
         if (privacyPrefs.pin)
           document.getElementById("pin-lock-screen").style.display = "flex";
-        if (window.location.protocol === "file:") {
-          document.getElementById("my-username").value = "ameer";
-          document.getElementById("my-password").value = "1234";
-        } else {
+        if (window.location.protocol !== "file:") {
           document.getElementById("demo-btn").style.display = "none";
           await syncUsersFromCloud();
           const savedUser = localStorage.getItem("itms_saved_user");
@@ -1979,6 +2291,12 @@
         applyLangUI();
       }
 
+      function revealAppWorkspace(username) {
+        document.getElementById("login-screen").style.display = "none";
+        document.getElementById("app-wrapper").style.display = "flex";
+        document.getElementById("display-my-id").innerText = username;
+      }
+
       function launchInstantPreview() {
         isPreviewMode = true;
         currentUsername = "ameer";
@@ -1989,7 +2307,7 @@
               {
                 type: "text",
                 content:
-                  "السلام علیکم امیر بھائی! گلزار نستعلیق فونٹ اور چلتا ہوا لیکوئڈ گلاس بیک گراؤنڈ واقعی لاجواب لگ رہا ہے۔",
+                  "السلام علیکم امیر بھائی! 3D شفاف شیشے کے پیچھے رنگ برنگے موشن ایلیمنٹس واقعی کمال لگ رہے ہیں۔",
                 sender: "them",
                 ts: Date.now() - 90000,
                 liked: true,
@@ -1997,15 +2315,14 @@
               {
                 type: "text",
                 content:
-                  "وعلیکم السلام! اب اردو اور English ایک ہی لائن میں بالکل رواں چلیں گی، کسی بھی میسج پر ڈبل کلک کر کے ❤️ لگائیں ✨",
+                  "وعلیکم السلام! جب رنگین گولے میسج کے نیچے سے گزرتے ہیں تو شیشے میں بلر ہو کر بالکل iOS لیکوئڈ گلاس جیسا لک دیتے ہیں ✨",
                 sender: "me",
                 ts: Date.now() - 30000,
               },
             ],
           },
         };
-        document.getElementById("login-screen").style.display = "none";
-        document.getElementById("display-my-id").innerText = "ameer";
+        revealAppWorkspace("ameer");
         document.getElementById("admin-open-btn").style.display =
           "inline-block";
         refreshAllAvatars();
@@ -2052,7 +2369,7 @@
                 {
                   type: "text",
                   content:
-                    "السلام علیکم امیر بھائی! گلزار نستعلیق فونٹ اور لائیو بیک گراؤنڈ اب بہترین کام کر رہے ہیں۔",
+                    "السلام علیکم امیر بھائی! 3D شفاف لیکوئڈ گلاس اور رنگ برنگے لائیو ایلیمنٹس اب بالکل تیار ہیں۔",
                   sender: "them",
                   ts: Date.now() - 60000,
                 },
@@ -2067,8 +2384,7 @@
           });
         });
 
-        document.getElementById("login-screen").style.display = "none";
-        document.getElementById("display-my-id").innerText = rawUser;
+        revealAppWorkspace(rawUser);
         updateOnlineIndicator();
 
         if (rawUser === ADMIN_USERNAME)
@@ -2780,9 +3096,9 @@
           div.className = "contact-item" + (activeChat === id ? " active" : "");
           div.innerHTML = `
         <div class="contact-meta">
-          <div class="avatar-circle" style="width:40px; height:40px; font-size:14px;">${renderAvatarContent(chat.name)}</div>
+          <div class="avatar-circle" style="width:38px; height:38px; font-size:14px;">${renderAvatarContent(chat.name)}</div>
           <div>
-            <strong style="display:block; font-size:14.5px;">${chat.name}</strong>
+            <strong style="display:block; font-size:14px;">${chat.name}</strong>
             <div class="contact-last-msg gulzar-bidi" dir="auto">${preview}</div>
           </div>
         </div>
