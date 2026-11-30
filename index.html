@@ -97,7 +97,6 @@
 
     <style>
       :root {
-        /* Ultra-Clean iOS Frosted Dark */
         --bg-base: #070b14;
         --bg-gradient:
           radial-gradient(
@@ -111,11 +110,11 @@
             transparent 45%
           );
         --glass-bg: rgba(13, 19, 33, 0.78);
-        --glass-card: rgba(23, 32, 52, 0.65);
-        --glass-header: rgba(10, 15, 27, 0.88);
+        --glass-card: rgba(23, 32, 52, 0.7);
+        --glass-header: rgba(10, 15, 27, 0.9);
         --glass-border: rgba(255, 255, 255, 0.1);
         --glass-specular: rgba(255, 255, 255, 0.18);
-        --glass-highlight: rgba(255, 255, 255, 0.06);
+        --glass-highlight: rgba(255, 255, 255, 0.07);
         --text-primary: #f8fafc;
         --text-secondary: #94a3b8;
         --accent: #38bdf8;
@@ -125,8 +124,8 @@
           rgba(14, 116, 144, 0.55) 0%,
           rgba(30, 64, 175, 0.62) 100%
         );
-        --recv-bubble: rgba(30, 41, 59, 0.72);
-        --input-bg: rgba(15, 23, 42, 0.85);
+        --recv-bubble: rgba(30, 41, 59, 0.75);
+        --input-bg: rgba(15, 23, 42, 0.88);
         --danger: #fb7185;
         --success: #34d399;
         --warning: #fbbf24;
@@ -150,12 +149,12 @@
             rgba(16, 185, 129, 0.1),
             transparent 45%
           );
-        --glass-bg: rgba(255, 255, 255, 0.82);
-        --glass-card: rgba(241, 245, 249, 0.85);
-        --glass-header: rgba(248, 250, 252, 0.92);
+        --glass-bg: rgba(255, 255, 255, 0.84);
+        --glass-card: rgba(241, 245, 249, 0.88);
+        --glass-header: rgba(248, 250, 252, 0.94);
         --glass-border: rgba(15, 23, 42, 0.09);
         --glass-specular: rgba(255, 255, 255, 0.95);
-        --glass-highlight: rgba(2, 132, 199, 0.07);
+        --glass-highlight: rgba(2, 132, 199, 0.08);
         --text-primary: #0f172a;
         --text-secondary: #475569;
         --accent: #0284c7;
@@ -180,9 +179,9 @@
             rgba(245, 158, 11, 0.1),
             transparent 45%
           );
-        --glass-bg: rgba(8, 26, 23, 0.8);
-        --glass-card: rgba(14, 40, 35, 0.7);
-        --glass-header: rgba(6, 20, 18, 0.9);
+        --glass-bg: rgba(8, 26, 23, 0.82);
+        --glass-card: rgba(14, 40, 35, 0.72);
+        --glass-header: rgba(6, 20, 18, 0.92);
         --glass-border: rgba(52, 211, 153, 0.15);
         --glass-specular: rgba(251, 191, 36, 0.25);
         --glass-highlight: rgba(16, 185, 129, 0.08);
@@ -196,7 +195,7 @@
           rgba(13, 148, 136, 0.55) 100%
         );
         --recv-bubble: rgba(15, 42, 37, 0.78);
-        --input-bg: rgba(7, 24, 21, 0.88);
+        --input-bg: rgba(7, 24, 21, 0.9);
         --tick-seen: #fbbf24;
         --shadow-glass: 0 22px 55px rgba(0, 0, 0, 0.65);
       }
@@ -204,8 +203,8 @@
       [data-theme="amoled"] {
         --bg-base: #000000;
         --bg-gradient: none;
-        --glass-bg: rgba(10, 10, 12, 0.92);
-        --glass-card: rgba(20, 20, 24, 0.85);
+        --glass-bg: rgba(10, 10, 12, 0.94);
+        --glass-card: rgba(20, 20, 24, 0.88);
         --glass-header: rgba(8, 8, 10, 0.96);
         --glass-border: rgba(255, 255, 255, 0.11);
         --glass-specular: rgba(255, 255, 255, 0.16);
@@ -215,7 +214,7 @@
         --accent: #38bdf8;
         --accent-grad: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
         --sent-bubble: rgba(2, 132, 199, 0.34);
-        --recv-bubble: rgba(26, 26, 30, 0.9);
+        --recv-bubble: rgba(26, 26, 30, 0.92);
         --input-bg: #111114;
         --tick-seen: #38bdf8;
         --shadow-glass: 0 24px 60px rgba(0, 0, 0, 0.95);
@@ -292,7 +291,7 @@
         border-radius: 11px;
         display: inline-flex;
         align-items: center;
-        gap: 5px;
+        gap: 6px;
       }
       .glass-pill-btn:hover {
         background: var(--glass-highlight);
@@ -348,8 +347,8 @@
         color: var(--accent);
       }
       .mini-brand-badge img {
-        width: 20px;
-        height: 20px;
+        width: 19px;
+        height: 19px;
         object-fit: contain;
         border-radius: 50%;
       }
@@ -438,6 +437,7 @@
         display: flex;
         align-items: center;
         gap: 9px;
+        min-width: 0;
       }
       .avatar-circle {
         width: 39px;
@@ -465,25 +465,28 @@
       }
       .header-actions {
         display: flex;
-        gap: 5px;
+        gap: 6px;
         align-items: center;
       }
 
       /* Sidebar Filter Tabs */
       .filter-tabs {
         display: flex;
-        gap: 5px;
+        gap: 6px;
         padding: 8px 12px 2px;
         flex-shrink: 0;
       }
       .filter-tab {
-        padding: 4px 10px;
+        padding: 4px 11px;
         border-radius: 14px;
         font-size: 11.5px;
         background: var(--glass-card);
         color: var(--text-secondary);
         border: 1px solid var(--glass-border);
         cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
       }
       .filter-tab.active-tab {
         background: var(--accent);
@@ -542,7 +545,7 @@
       .contact-last-msg {
         font-size: 12px;
         color: var(--text-secondary);
-        max-width: 150px;
+        max-width: 155px;
         white-space: nowrap;
         overflow: hidden;
         text-overflow: ellipsis;
@@ -644,7 +647,7 @@
 
       .chat-header {
         position: relative;
-        z-index: 4;
+        z-index: 15;
         padding: 10px 14px;
         background: var(--glass-header);
         border-bottom: 1px solid var(--glass-border);
@@ -661,6 +664,61 @@
         padding: 6px 10px;
         margin-right: 8px;
         border-radius: 10px;
+      }
+
+      /* Dropdown Menus (Header 3-Dots & Input Plus) */
+      .dropdown-popover {
+        display: none;
+        position: absolute;
+        z-index: 60;
+        background: var(--glass-header);
+        backdrop-filter: blur(26px);
+        -webkit-backdrop-filter: blur(26px);
+        border: 1px solid var(--glass-specular);
+        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+        border-radius: 16px;
+        padding: 6px;
+        min-width: 195px;
+        flex-direction: column;
+        gap: 3px;
+        animation: msgPop 0.16s var(--ios-spring);
+      }
+      #header-more-menu {
+        top: 54px;
+        right: 14px;
+      }
+      #attach-plus-menu {
+        bottom: 64px;
+        left: 54px;
+      }
+
+      .menu-row-btn {
+        background: transparent;
+        color: var(--text-primary);
+        padding: 8px 11px;
+        border-radius: 11px;
+        font-size: 13px;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-align: start;
+        width: 100%;
+      }
+      .menu-row-btn:hover {
+        background: var(--glass-highlight);
+      }
+      .menu-row-btn svg {
+        width: 16px;
+        height: 16px;
+        flex-shrink: 0;
+        color: var(--accent);
+      }
+      .menu-row-btn.danger-row {
+        color: var(--danger);
+      }
+      .menu-row-btn.danger-row svg {
+        color: var(--danger);
       }
 
       /* Empty State ITMS Brand Watermark */
@@ -710,6 +768,8 @@
         color: var(--accent);
         border: 1px solid var(--glass-specular);
         box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+        align-items: center;
+        justify-content: center;
       }
 
       /* Message Bubbles */
@@ -750,7 +810,6 @@
         font-style: italic;
       }
 
-      /* Reply Quote Block Inside Bubble */
       .reply-quote-box {
         background: rgba(0, 0, 0, 0.22);
         border-left: 3px solid var(--accent);
@@ -839,7 +898,7 @@
         border-color: var(--glass-border);
       }
 
-      /* Custom Voice Player with Speed & Waveform */
+      /* Custom Voice Player */
       .voice-player-box {
         display: flex;
         align-items: center;
@@ -855,20 +914,6 @@
         padding: 3px 7px;
         font-size: 11px;
         font-weight: 700;
-      }
-      .waveform-bars {
-        display: flex;
-        align-items: center;
-        gap: 2.5px;
-        height: 22px;
-        flex: 1;
-      }
-      .waveform-bars span {
-        display: block;
-        width: 3px;
-        background: var(--accent);
-        border-radius: 2px;
-        opacity: 0.75;
       }
 
       /* Floating WhatsApp Action & Reaction Menu */
@@ -913,16 +958,22 @@
         background: var(--glass-card);
         color: var(--text-primary);
         border: 1px solid var(--glass-border);
-        padding: 6px 8px;
+        padding: 6px 9px;
         font-size: 12px;
         border-radius: 10px;
         text-align: start;
         display: flex;
         align-items: center;
-        gap: 5px;
+        gap: 6px;
       }
       .ctx-action-btn:hover {
         background: var(--glass-highlight);
+      }
+      .ctx-action-btn svg {
+        width: 14px;
+        height: 14px;
+        color: var(--accent);
+        flex-shrink: 0;
       }
 
       /* Reply Bar & Quick Drawers Above Input */
@@ -952,15 +1003,16 @@
         overflow-y: auto;
       }
 
+      /* Clean WhatsApp-Style Input Area */
       .input-area {
         position: relative;
-        z-index: 4;
+        z-index: 10;
         padding: 8px 12px;
         padding-bottom: max(9px, env(safe-area-inset-bottom));
         background: var(--glass-header);
         border-top: 1px solid var(--glass-border);
         display: flex;
-        gap: 6px;
+        gap: 7px;
         align-items: center;
         flex-shrink: 0;
       }
@@ -986,6 +1038,9 @@
         align-items: center;
         justify-content: center;
         flex-shrink: 0;
+      }
+      .icon-btn:hover {
+        background: var(--glass-highlight);
       }
       .icon-btn svg {
         width: 17px;
@@ -1200,7 +1255,7 @@
     </style>
   </head>
 
-  <body onclick="closeReactionPicker()">
+  <body onclick="closeAllPopups()">
     <input
       type="file"
       id="dp-file-input"
@@ -1223,7 +1278,7 @@
       onchange="sendViewOncePhoto(event)"
     />
 
-    <!-- Floating WhatsApp Action & Reaction Menu -->
+    <!-- Floating WhatsApp Action & Reaction Menu (100% SVG Icons) -->
     <div id="reaction-picker" onclick="event.stopPropagation()">
       <div class="emoji-row">
         <button class="react-emoji-btn" onclick="applyReaction('❤️')">
@@ -1247,26 +1302,83 @@
       </div>
       <div class="action-grid">
         <button class="ctx-action-btn" onclick="triggerReplyMessage()">
-          ↩️ Reply
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <polyline points="9 17 4 12 9 7" />
+            <path d="M20 18v-2a4 4 0 0 0-4-4H4" />
+          </svg>
+          <span>Reply</span>
         </button>
         <button class="ctx-action-btn" onclick="copySelectedMessage()">
-          📋 Copy
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <rect x="9" y="9" width="13" height="13" rx="2" />
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+          </svg>
+          <span>Copy</span>
         </button>
         <button
           class="ctx-action-btn"
           id="ctx-edit-btn"
           onclick="triggerEditMessage()"
         >
-          ✏️ Edit
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M12 20h9" />
+            <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
+          </svg>
+          <span>Edit</span>
         </button>
         <button class="ctx-action-btn" onclick="triggerForwardMessage()">
-          ↪️ Forward
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <polyline points="15 17 20 12 15 7" />
+            <path d="M4 18v-2a4 4 0 0 1 4-4h12" />
+          </svg>
+          <span>Forward</span>
         </button>
         <button class="ctx-action-btn" onclick="toggleStarMessage()">
-          ⭐ Star
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <polygon
+              points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+            />
+          </svg>
+          <span>Star</span>
         </button>
         <button class="ctx-action-btn" onclick="pinSelectedMessage()">
-          📌 Pin Top
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <line x1="12" y1="17" x2="12" y2="22" />
+            <path
+              d="M5 17h14v-1.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V6h1a2 2 0 0 0 0-4H8a2 2 0 0 0 0 4h1v4.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24Z"
+            />
+          </svg>
+          <span>Pin Top</span>
         </button>
         <button
           class="ctx-action-btn"
@@ -1274,7 +1386,19 @@
           style="color: var(--danger); grid-column: span 2"
           onclick="deleteForEveryone()"
         >
-          🗑️ سب کے لیے ڈیلیٹ کریں
+          <svg
+            style="color: var(--danger)"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <polyline points="3 6 5 6 21 6" />
+            <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
+            <path d="M10 11v6" />
+            <path d="M14 11v6" />
+          </svg>
+          <span>سب کے لیے ڈیلیٹ کریں</span>
         </button>
       </div>
     </div>
@@ -1331,7 +1455,21 @@
           "
         >
           <button class="glass-pill-btn" onclick="cycleTheme()">
-            🎨 تھیم بدلیں
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            </svg>
+            تھیم بدلیں
           </button>
           <button class="glass-pill-btn" onclick="toggleLang()">
             اردو / English
@@ -1392,7 +1530,7 @@
             justify-content: center;
           "
         >
-          ⚡ ڈائریکٹ ڈیمو کھولیں
+          ڈائریکٹ ڈیمو کھولیں
         </button>
         <div id="login-status"></div>
         <div class="owner-tag">بانی و ایڈمن: <span>امیر مسلم</span></div>
@@ -1414,7 +1552,7 @@
               >
                 ?
               </div>
-              <div>
+              <div style="min-width: 0">
                 <div style="display: flex; align-items: center; gap: 6px">
                   <strong id="display-my-id" style="font-size: 15px"></strong>
                   <span class="mini-brand-badge"
@@ -1428,33 +1566,61 @@
                 </div>
                 <div
                   id="my-bio-preview"
-                  style="font-size: 11px; color: var(--text-secondary)"
+                  style="
+                    font-size: 11px;
+                    color: var(--text-secondary);
+                    white-space: nowrap;
+                    overflow: hidden;
+                    text-overflow: ellipsis;
+                  "
                 >
                   Available • Lite
                 </div>
               </div>
             </div>
             <div class="header-actions">
+              <!-- Admin Crown SVG -->
               <button
                 id="admin-open-btn"
-                class="glass-pill-btn"
+                class="icon-btn"
                 style="
+                  width: 34px;
+                  height: 34px;
                   background: var(--accent-grad);
                   color: #fff;
                   display: none;
                 "
                 onclick="openAdminPanel()"
+                title="Admin Panel"
               >
-                👑
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M2 4l3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14" />
+                </svg>
               </button>
+              <!-- Starred SVG -->
               <button
                 class="icon-btn"
                 style="width: 34px; height: 34px"
                 onclick="openStarredModal()"
                 title="Starred Messages"
               >
-                ⭐
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  />
+                </svg>
               </button>
+              <!-- Settings Gear SVG -->
               <button
                 class="icon-btn"
                 style="width: 34px; height: 34px"
@@ -1473,6 +1639,7 @@
                   />
                 </svg>
               </button>
+              <!-- Logout Power SVG -->
               <button
                 class="icon-btn"
                 style="width: 34px; height: 34px; color: var(--danger)"
@@ -1509,8 +1676,22 @@
               class="filter-tab"
               id="tab-pinned"
               onclick="setChatFilter('pinned')"
-              >Pinned 📌</span
             >
+              <svg
+                width="11"
+                height="11"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+              >
+                <line x1="12" y1="17" x2="12" y2="22" />
+                <path
+                  d="M5 17h14v-1.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V6h1a2 2 0 0 0 0-4H8a2 2 0 0 0 0 4h1v4.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24Z"
+                />
+              </svg>
+              Pinned
+            </span>
           </div>
 
           <div class="search-box">
@@ -1559,6 +1740,7 @@
             </button>
           </div>
 
+          <!-- Clean & Uncluttered Chat Header (Audio Call, Video Call, More Menu) -->
           <div class="chat-header">
             <div style="display: flex; align-items: center; min-width: 0">
               <button class="back-btn" onclick="closeChatMobile()">←</button>
@@ -1596,68 +1778,182 @@
             </div>
             <div
               id="call-btns"
-              style="display: none; gap: 5px; flex-wrap: wrap"
+              style="display: none; gap: 7px; align-items: center"
             >
-              <button
-                class="icon-btn"
-                onclick="toggleInChatSearch()"
-                title="Search Chat"
-              >
-                🔍
-              </button>
-              <button
-                class="icon-btn"
-                onclick="togglePinCurrentChat()"
-                id="pin-chat-btn"
-                title="Pin Chat"
-              >
-                📌
-              </button>
-              <button
-                class="icon-btn"
-                onclick="toggleChatLock()"
-                id="lock-chat-btn"
-                title="Lock Chat"
-              >
-                🔒
-              </button>
-              <button
-                class="icon-btn"
-                onclick="exportCurrentChat()"
-                title="Export Backup"
-              >
-                💾
-              </button>
+              <!-- Audio Call SVG -->
               <button
                 class="icon-btn"
                 onclick="startCall(false)"
                 title="Audio Call"
               >
-                📞
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  />
+                </svg>
               </button>
+              <!-- Video Call SVG -->
               <button
                 class="icon-btn"
                 onclick="startCall(true)"
                 title="Video Call"
               >
-                📹
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polygon points="23 7 16 12 23 17 23 7" />
+                  <rect x="1" y="5" width="15" height="14" rx="2" ry="2" />
+                </svg>
               </button>
+              <!-- Three Dots More Menu SVG -->
               <button
                 class="icon-btn"
-                onclick="clearCurrentChatMessages()"
-                title="Clear Messages"
+                onclick="toggleHeaderMoreMenu(event)"
+                title="مزید آپشنز"
               >
-                🧹
-              </button>
-              <button
-                class="icon-btn"
-                onclick="deleteCurrentChat()"
-                style="color: var(--danger)"
-                title="Delete Chat"
-              >
-                🗑️
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                >
+                  <circle cx="12" cy="5" r="1.5" />
+                  <circle cx="12" cy="12" r="1.5" />
+                  <circle cx="12" cy="19" r="1.5" />
+                </svg>
               </button>
             </div>
+          </div>
+
+          <!-- Header 3-Dots Dropdown Menu (Search, Pin, Lock, Export, Clear, Delete) -->
+          <div
+            id="header-more-menu"
+            class="dropdown-popover"
+            onclick="event.stopPropagation()"
+          >
+            <button
+              class="menu-row-btn"
+              onclick="
+                closeAllPopups();
+                toggleInChatSearch();
+              "
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <span>چیٹ میں تلاش کریں</span>
+            </button>
+            <button
+              class="menu-row-btn"
+              onclick="
+                closeAllPopups();
+                togglePinCurrentChat();
+              "
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <line x1="12" y1="17" x2="12" y2="22" />
+                <path
+                  d="M5 17h14v-1.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V6h1a2 2 0 0 0 0-4H8a2 2 0 0 0 0 4h1v4.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24Z"
+                />
+              </svg>
+              <span>چیٹ پن / ان پن کریں</span>
+            </button>
+            <button
+              class="menu-row-btn"
+              onclick="
+                closeAllPopups();
+                toggleChatLock();
+              "
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
+              <span>چیٹ لاک پاس ورڈ</span>
+            </button>
+            <button
+              class="menu-row-btn"
+              onclick="
+                closeAllPopups();
+                exportCurrentChat();
+              "
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>چیٹ بیک اپ ایکسپورٹ</span>
+            </button>
+            <button
+              class="menu-row-btn"
+              onclick="
+                closeAllPopups();
+                clearCurrentChatMessages();
+              "
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M20 20H7L3 16c-.6-.6-.6-1.5 0-2.1l10-10c.6-.6 1.5-.6 2.1 0l6 6c.6.6.6 1.5 0 2.1L13 20"
+                />
+                <path d="M6 11l7 7" />
+              </svg>
+              <span>میسجز صاف کریں</span>
+            </button>
+            <button
+              class="menu-row-btn danger-row"
+              onclick="
+                closeAllPopups();
+                deleteCurrentChat();
+              "
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <polyline points="3 6 5 6 21 6" />
+                <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
+                <path d="M10 11v6" />
+                <path d="M14 11v6" />
+              </svg>
+              <span>پوری چیٹ ڈیلیٹ کریں</span>
+            </button>
           </div>
 
           <!-- Pinned Message Top Banner -->
@@ -1695,7 +1991,7 @@
             </button>
           </div>
 
-          <div id="compress-banner">⏳ فائل ہلکی ہو رہی ہے...</div>
+          <div id="compress-banner">فائل ہلکی ہو رہی ہے...</div>
 
           <!-- Empty State ITMS Brand Watermark -->
           <div id="empty-chat-watermark">
@@ -1739,7 +2035,16 @@
             onscroll="handleMessagesScroll()"
           ></div>
           <button id="scroll-bottom-btn" onclick="scrollToBottomSmooth()">
-            ↓
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+            >
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
           </button>
 
           <!-- Reply Preview Bar -->
@@ -1773,6 +2078,70 @@
           <!-- Quick Emoji Drawer -->
           <div id="emoji-drawer"></div>
 
+          <!-- Plus (+) Attachment Popover Menu -->
+          <div
+            id="attach-plus-menu"
+            class="dropdown-popover"
+            onclick="event.stopPropagation()"
+          >
+            <button
+              class="menu-row-btn"
+              onclick="
+                closeAllPopups();
+                document.getElementById('file-input').click();
+              "
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"
+                />
+              </svg>
+              <span>تصویر، ویڈیو یا فائل</span>
+            </button>
+            <button
+              class="menu-row-btn"
+              onclick="
+                closeAllPopups();
+                document.getElementById('view-once-input').click();
+              "
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 8v8" />
+                <path d="M10 10l2-2" />
+              </svg>
+              <span>View Once تصویر</span>
+            </button>
+            <button
+              class="menu-row-btn"
+              onclick="
+                closeAllPopups();
+                toggleQuickReplies();
+              "
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+              <span>فوری جملے (Quick Replies)</span>
+            </button>
+          </div>
+
+          <!-- Clean & Balanced Input Area (Emoji + Plus + Text + Mic + Send) -->
           <div class="input-area">
             <input
               type="file"
@@ -1780,41 +2149,39 @@
               style="display: none"
               onchange="sendFile()"
             />
+            <!-- Emoji Smile SVG -->
             <button
               class="icon-btn"
               onclick="toggleEmojiDrawer()"
               title="Emojis"
             >
-              😊
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                <line x1="9" y1="9" x2="9.01" y2="9" />
+                <line x1="15" y1="9" x2="15.01" y2="9" />
+              </svg>
             </button>
+            <!-- Plus (+) Menu SVG -->
             <button
               class="icon-btn"
-              onclick="toggleQuickReplies()"
-              title="Quick Replies"
+              onclick="toggleAttachPlusMenu(event)"
+              title="اٹیچمنٹ اور ٹولز"
             >
-              ⚡
-            </button>
-            <button
-              class="icon-btn"
-              onclick="document.getElementById('file-input').click()"
-              title="Attach File"
-            >
-              📎
-            </button>
-            <button
-              class="icon-btn"
-              onclick="document.getElementById('view-once-input').click()"
-              title="View Once Photo"
-            >
-              1️⃣
-            </button>
-            <button
-              class="icon-btn"
-              id="mic-btn"
-              onclick="toggleRecord()"
-              title="Voice Note"
-            >
-              🎤
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+              >
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg>
             </button>
             <input
               type="text"
@@ -1824,6 +2191,27 @@
               oninput="onMessageInputChange()"
               onkeypress="handleInputKey(event)"
             />
+            <!-- Mic SVG -->
+            <button
+              class="icon-btn"
+              id="mic-btn"
+              onclick="toggleRecord()"
+              title="Voice Note"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"
+                />
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                <line x1="12" y1="19" x2="12" y2="23" />
+                <line x1="8" y1="23" x2="16" y2="23" />
+              </svg>
+            </button>
             <button
               onclick="sendText()"
               id="txt-send"
@@ -1840,7 +2228,7 @@
     <div id="starred-modal" class="modal-overlay">
       <div class="modal-card glass-panel">
         <div class="modal-header">
-          <h3 style="font-size: 17px">⭐ پسندیدہ اور محفوظ میسجز</h3>
+          <h3 style="font-size: 17px">پسندیدہ اور محفوظ میسجز</h3>
           <button
             class="glass-pill-btn"
             onclick="
@@ -1859,7 +2247,7 @@
       <div class="modal-card glass-panel" style="text-align: center">
         <div class="modal-header">
           <h3 style="font-size: 16px; color: var(--accent)">
-            1️⃣ ایک بار دیکھی جانے والی تصویر
+            ایک بار دیکھی جانے والی تصویر
           </h3>
           <button class="glass-pill-btn" onclick="closeViewOnceModal()">
             ✕ بند کریں
@@ -1883,13 +2271,12 @@
     <div id="settings-modal" class="modal-overlay">
       <div class="modal-card glass-panel">
         <div class="modal-header">
-          <h3 style="font-size: 17px">⚙️ سیٹنگز، تھیم اور پرائیویسی</h3>
+          <h3 style="font-size: 17px">سیٹنگز، تھیم اور پرائیویسی</h3>
           <button class="glass-pill-btn" onclick="closeSettingsModal()">
             ✕ بند کریں
           </button>
         </div>
 
-        <!-- ITMS Brand & Ownership Card -->
         <div
           class="setting-section"
           style="display: flex; align-items: center; gap: 12px"
@@ -1922,9 +2309,8 @@
           </div>
         </div>
 
-        <!-- Profile DP & Bio -->
         <div class="setting-section">
-          <h4>🖼️ پروفائل تصویر اور اسٹیٹس بائیو</h4>
+          <h4>پروفائل تصویر اور اسٹیٹس بائیو</h4>
           <div
             style="
               display: flex;
@@ -1951,7 +2337,7 @@
                   style="background: var(--accent-grad); color: #fff"
                   onclick="document.getElementById('dp-file-input').click()"
                 >
-                  📷 نئی DP
+                  نئی تصویر
                 </button>
                 <button
                   class="glass-pill-btn"
@@ -1971,25 +2357,24 @@
           />
         </div>
 
-        <!-- Themes, Wallpaper & Font Size -->
         <div class="setting-section">
-          <h4>🎨 انٹرفیس تھیم، وال پیپر اور فونٹ</h4>
+          <h4>انٹرفیس تھیم، وال پیپر اور فونٹ</h4>
           <div class="theme-grid">
             <div class="theme-chip" id="th-dark" onclick="setTheme('dark')">
-              🌌 iOS Frosted Dark
+              iOS Frosted Dark
             </div>
             <div class="theme-chip" id="th-light" onclick="setTheme('light')">
-              ☀️ Crystal Light
+              Crystal Light
             </div>
             <div
               class="theme-chip"
               id="th-emerald"
               onclick="setTheme('emerald')"
             >
-              👑 Royal Emerald
+              Royal Emerald
             </div>
             <div class="theme-chip" id="th-amoled" onclick="setTheme('amoled')">
-              🖤 Pure Obsidian
+              Pure Obsidian
             </div>
           </div>
           <div class="toggle-row" style="margin-top: 8px">
@@ -1999,7 +2384,7 @@
                 class="glass-pill-btn"
                 onclick="document.getElementById('wp-file-input').click()"
               >
-                🖼️ لگائیں
+                لگائیں
               </button>
               <button
                 class="glass-pill-btn"
@@ -2024,9 +2409,8 @@
           </div>
         </div>
 
-        <!-- Privacy & Disappearing Messages -->
         <div class="setting-section">
-          <h4>🛡️ پرائیویسی اور غائب ہونے والے میسجز</h4>
+          <h4>پرائیویسی اور غائب ہونے والے میسجز</h4>
           <div class="toggle-row">
             <span>غائب ہونے والے میسجز (Timer)</span>
             <select
@@ -2081,9 +2465,8 @@
           </div>
         </div>
 
-        <!-- Low-Data Meter & Storage -->
         <div class="setting-section">
-          <h4>⚡ الٹرا لو-ڈیٹا میٹر اور میموری</h4>
+          <h4>الٹرا لو-ڈیٹا میٹر اور میموری</h4>
           <div class="toggle-row">
             <span>Smart Low-Data Mode</span>
             <input
@@ -2124,7 +2507,7 @@
       <div class="modal-card glass-panel">
         <div class="modal-header">
           <h3 style="color: var(--accent); font-size: 17px">
-            👑 ایڈمن پینل — امیر مسلم
+            ایڈمن پینل — امیر مسلم
           </h3>
           <button
             class="glass-pill-btn"
@@ -2135,9 +2518,8 @@
           </button>
         </div>
 
-        <!-- Global Announcement Control -->
         <div class="setting-section">
-          <h4>📢 تمام ممبران کے لیے اعلان (Global Banner)</h4>
+          <h4>تمام ممبران کے لیے اعلان (Global Banner)</h4>
           <div style="display: flex; gap: 6px">
             <input
               type="text"
@@ -2336,6 +2718,28 @@
         },
       };
 
+      function closeAllPopups() {
+        document.getElementById("reaction-picker").style.display = "none";
+        document.getElementById("header-more-menu").style.display = "none";
+        document.getElementById("attach-plus-menu").style.display = "none";
+      }
+
+      function toggleHeaderMoreMenu(e) {
+        e.stopPropagation();
+        const menu = document.getElementById("header-more-menu");
+        const isOpen = menu.style.display === "flex";
+        closeAllPopups();
+        menu.style.display = isOpen ? "none" : "flex";
+      }
+
+      function toggleAttachPlusMenu(e) {
+        e.stopPropagation();
+        const menu = document.getElementById("attach-plus-menu");
+        const isOpen = menu.style.display === "flex";
+        closeAllPopups();
+        menu.style.display = isOpen ? "none" : "flex";
+      }
+
       function trackDataBytes(strOrObj) {
         try {
           const len =
@@ -2420,7 +2824,9 @@
 
       function renderAvatarContent(username) {
         if (!username) return "?";
-        if (username === currentUsername) return "📝";
+        if (username === currentUsername) {
+          return `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`;
+        }
         const dp = USER_PROFILES[username]?.dp;
         if (dp) return `<img src="${dp}" alt="${username}">`;
         return username.charAt(0).toUpperCase();
@@ -2464,8 +2870,7 @@
           const ann = await annRes.json();
           if (ann && ann.text) {
             const bar = document.getElementById("global-announcement");
-            document.getElementById("announcement-text").innerText =
-              "📢 " + ann.text;
+            document.getElementById("announcement-text").innerText = ann.text;
             bar.style.display = "flex";
           }
         } catch (e) {}
@@ -2572,7 +2977,6 @@
         }
       }
 
-      /* IndexedDB Storage */
       function openDB() {
         return new Promise((resolve, reject) => {
           const req = indexedDB.open("ITMS_Messenger_DB", 1);
@@ -2650,7 +3054,7 @@
             body: JSON.stringify(ALLOWED_USERS),
           });
           if (syncEl) {
-            syncEl.innerText = "✅ محفوظ ہو گیا!";
+            syncEl.innerText = "محفوظ ہو گیا!";
             setTimeout(() => {
               syncEl.innerText = "";
             }, 2200);
@@ -2762,7 +3166,7 @@
                 msgId: "note_welcome",
                 type: "text",
                 content:
-                  "📝 یہ آپ کا ذاتی نوٹ پیڈ (Saved Notes) ہے۔ یہاں ضروری لنکس، پاس ورڈز اور میسجز محفوظ رکھیں—اس پر کوئی انٹرنیٹ خرچ نہیں ہوتا۔",
+                  "یہ آپ کا ذاتی نوٹ پیڈ (Saved Notes) ہے۔ یہاں ضروری لنکس، پاس ورڈز اور میسجز محفوظ رکھیں—اس پر کوئی انٹرنیٹ خرچ نہیں ہوتا۔",
                 sender: "me",
                 ts: Date.now(),
                 status: "seen",
@@ -2783,7 +3187,7 @@
               msgId: "d1",
               type: "text",
               content:
-                "السلام علیکم امیر بھائی! نیا انٹرفیس اور تمام 27 فیچرز زبردست ہیں۔",
+                "السلام علیکم امیر بھائی! نیا انٹرفیس اور SVG آئیکنز بالکل صاف ستھرے لگ رہے ہیں۔",
               sender: "them",
               ts: Date.now() - 60000,
               reaction: "❤️",
@@ -2802,8 +3206,7 @@
         document.getElementById("login-screen").style.display = "none";
         document.getElementById("app-wrapper").style.display = "flex";
         document.getElementById("display-my-id").innerText = "ameer";
-        document.getElementById("admin-open-btn").style.display =
-          "inline-block";
+        document.getElementById("admin-open-btn").style.display = "inline-flex";
         refreshAllAvatars();
         selectChat("ishaq");
       }
@@ -2848,7 +3251,7 @@
         document.getElementById("display-my-id").innerText = rawUser;
         if (rawUser === ADMIN_USERNAME)
           document.getElementById("admin-open-btn").style.display =
-            "inline-block";
+            "inline-flex";
 
         btn.disabled = false;
         statusEl.innerText = "";
@@ -2960,7 +3363,7 @@
               if (target) {
                 target.deleted = true;
                 target.type = "text";
-                target.content = "🚫 یہ میسج ڈیلیٹ کر دیا گیا ہے";
+                target.content = "یہ میسج ڈیلیٹ کر دیا گیا ہے";
                 updated = true;
               }
             } else if (item.kind === "typing" && activeChat === from) {
@@ -3061,9 +3464,9 @@
         if (changed) await saveHistory();
       }
 
-      /* Context Action Menu Functions */
       function openReactionPicker(event, index) {
         event.stopPropagation();
+        closeAllPopups();
         selectedMsgIndex = index;
         const msgObj = chatHistory[activeChat]?.msgs[index];
         document.getElementById("ctx-edit-btn").style.display =
@@ -3090,15 +3493,11 @@
         picker.style.top = y + "px";
       }
 
-      function closeReactionPicker() {
-        document.getElementById("reaction-picker").style.display = "none";
-      }
-
       async function applyReaction(emoji) {
         const msgObj = chatHistory[activeChat]?.msgs[selectedMsgIndex];
         if (!msgObj) return;
         msgObj.reaction = msgObj.reaction === emoji ? "" : emoji;
-        closeReactionPicker();
+        closeAllPopups();
         await saveHistory();
         renderMessages();
         if (msgObj.msgId)
@@ -3113,12 +3512,12 @@
         const msgObj = chatHistory[activeChat]?.msgs[selectedMsgIndex];
         if (msgObj && msgObj.type === "text")
           navigator.clipboard.writeText(msgObj.content);
-        closeReactionPicker();
+        closeAllPopups();
       }
 
       function triggerReplyMessage() {
         const msgObj = chatHistory[activeChat]?.msgs[selectedMsgIndex];
-        closeReactionPicker();
+        closeAllPopups();
         if (!msgObj) return;
         activeReplyQuote =
           msgObj.type === "text"
@@ -3137,7 +3536,7 @@
 
       async function triggerEditMessage() {
         const msgObj = chatHistory[activeChat]?.msgs[selectedMsgIndex];
-        closeReactionPicker();
+        closeAllPopups();
         if (!msgObj || msgObj.sender !== "me" || msgObj.type !== "text") return;
         const edited = prompt("میسج ایڈٹ کریں:", msgObj.content);
         if (edited && edited.trim() && edited.trim() !== msgObj.content) {
@@ -3157,11 +3556,11 @@
 
       async function deleteForEveryone() {
         const msgObj = chatHistory[activeChat]?.msgs[selectedMsgIndex];
-        closeReactionPicker();
+        closeAllPopups();
         if (!msgObj || msgObj.sender !== "me") return;
         msgObj.deleted = true;
         msgObj.type = "text";
-        msgObj.content = "🚫 آپ نے یہ میسج ڈیلیٹ کر دیا";
+        msgObj.content = "آپ نے یہ میسج ڈیلیٹ کر دیا";
         await saveHistory();
         renderMessages();
         renderContacts();
@@ -3174,7 +3573,7 @@
 
       async function triggerForwardMessage() {
         const msgObj = chatHistory[activeChat]?.msgs[selectedMsgIndex];
-        closeReactionPicker();
+        closeAllPopups();
         if (!msgObj) return;
         const target = prompt("کس ممبر کو فارورڈ کرنا ہے؟ (یوزر نیم لکھیں):");
         if (!target) return;
@@ -3211,7 +3610,7 @@
 
       async function toggleStarMessage() {
         const msgObj = chatHistory[activeChat]?.msgs[selectedMsgIndex];
-        closeReactionPicker();
+        closeAllPopups();
         if (!msgObj) return;
         msgObj.starred = !msgObj.starred;
         await saveHistory();
@@ -3220,11 +3619,11 @@
 
       async function pinSelectedMessage() {
         const msgObj = chatHistory[activeChat]?.msgs[selectedMsgIndex];
-        closeReactionPicker();
+        closeAllPopups();
         if (!msgObj || !activeChat) return;
         chatHistory[activeChat].pinnedMsg = {
           msgId: msgObj.msgId,
-          text: msgObj.type === "text" ? msgObj.content : "📎 میڈیا فائل",
+          text: msgObj.type === "text" ? msgObj.content : "میڈیا فائل",
         };
         await saveHistory();
         updatePinnedBanner();
@@ -3242,7 +3641,7 @@
         const pm = chatHistory[activeChat]?.pinnedMsg;
         if (pm) {
           document.getElementById("pinned-msg-text").innerText =
-            "📌 پن میسج: " + pm.text;
+            "پن میسج: " + pm.text;
           banner.style.display = "flex";
         } else {
           banner.style.display = "none";
@@ -3268,7 +3667,7 @@
               row.className = "admin-user-row";
               row.style.flexDirection = "column";
               row.style.alignItems = "flex-start";
-              row.innerHTML = `<small style="color:var(--accent)">${user} • ${formatTime(m.ts)}</small><div class="gulzar-bidi" style="font-size:13.5px">${m.type === "text" ? m.content : "📎 میڈیا فائل"}</div>`;
+              row.innerHTML = `<small style="color:var(--accent)">${user} • ${formatTime(m.ts)}</small><div class="gulzar-bidi" style="font-size:13.5px">${m.type === "text" ? m.content : "میڈیا فائل"}</div>`;
               list.appendChild(row);
             }
           });
@@ -3278,13 +3677,12 @@
         document.getElementById("starred-modal").style.display = "flex";
       }
 
-      /* View Once Photo */
       async function sendViewOncePhoto(event) {
         const file = event.target.files[0];
         if (!file || !activeChat) return;
         const banner = document.getElementById("compress-banner");
         banner.style.display = "block";
-        banner.innerText = "1️⃣ View Once تصویر تیار ہو رہی ہے...";
+        banner.innerText = "View Once تصویر تیار ہو رہی ہے...";
         const compressed = await compressImage(file, 620, 0.58);
         banner.style.display = "none";
         await sendPayload({
@@ -3312,7 +3710,6 @@
         document.getElementById("view-once-modal").style.display = "none";
       }
 
-      /* Chat Controls: Filter, Pin Chat, Lock Chat, Search, Clear, Export */
       function setChatFilter(f) {
         chatFilter = f;
         document
@@ -3347,6 +3744,7 @@
           }
         }
         await saveHistory();
+        renderContacts();
       }
 
       function toggleInChatSearch() {
@@ -3403,7 +3801,7 @@
         const btn = document.getElementById("scroll-bottom-btn");
         btn.style.display =
           box.scrollHeight - box.scrollTop - box.clientHeight > 140
-            ? "block"
+            ? "inline-flex"
             : "none";
       }
       function scrollToBottomSmooth() {
@@ -3411,7 +3809,6 @@
         box.scrollTo({ top: box.scrollHeight, behavior: "smooth" });
       }
 
-      /* Settings Modal */
       function openSettingsModal() {
         document.getElementById("settings-modal").style.display = "flex";
         document.getElementById("settings-dp-name").innerText = currentUsername;
@@ -3499,7 +3896,6 @@
         }
       }
 
-      /* Media Compression & Send */
       function compressImage(file, maxDim = 780, quality = 0.62) {
         return new Promise((resolve) => {
           const img = new Image();
@@ -3535,7 +3931,7 @@
         try {
           if (file.type.startsWith("image/")) {
             banner.style.display = "block";
-            banner.innerText = "🖼️ تصویر کو الٹرا لائٹ بنایا جا رہا ہے...";
+            banner.innerText = "تصویر کو الٹرا لائٹ بنایا جا رہا ہے...";
             const compressed = await compressImage(file);
             banner.style.display = "none";
             await sendPayload({
@@ -3562,7 +3958,6 @@
         fileInput.value = "";
       }
 
-      /* Calls */
       async function startCall(withVideo) {
         if (!activeChat || activeChat === currentUsername) return;
         try {
@@ -3654,7 +4049,6 @@
         document.getElementById("call-modal").style.display = "none";
       }
 
-      /* Admin Controls */
       async function openAdminPanel() {
         if (currentUsername !== ADMIN_USERNAME) return;
         document.getElementById("admin-modal").style.display = "flex";
@@ -3945,6 +4339,9 @@
             (chatHistory[b].pinned ? 1 : 0) - (chatHistory[a].pinned ? 1 : 0),
         );
 
+        const pinSvg = `<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2"><line x1="12" y1="17" x2="12" y2="22"/><path d="M5 17h14v-1.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V6h1a2 2 0 0 0 0-4H8a2 2 0 0 0 0 4h1v4.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24Z"/></svg>`;
+        const lockSvg = `<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="var(--warning)" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`;
+
         ids.forEach((id) => {
           const chat = chatHistory[id];
           if (chatFilter === "unread" && !(chat.unread > 0)) return;
@@ -3957,11 +4354,11 @@
           let preview = "نیا رابطہ";
           if (lastMsg) {
             if (lastMsg.type === "text") preview = lastMsg.content;
-            else if (lastMsg.type === "audio") preview = "🎤 وائس میسج";
-            else if (lastMsg.viewOnce) preview = "1️⃣ View Once تصویر";
-            else if (lastMsg.type === "image") preview = "🖼️ تصویر";
-            else if (lastMsg.type === "video") preview = "🎬 ویڈیو";
-            else preview = "📄 فائل";
+            else if (lastMsg.type === "audio") preview = "وائس میسج";
+            else if (lastMsg.viewOnce) preview = "View Once تصویر";
+            else if (lastMsg.type === "image") preview = "تصویر";
+            else if (lastMsg.type === "video") preview = "ویڈیو";
+            else preview = "فائل";
           }
 
           const titleLabel =
@@ -3972,7 +4369,7 @@
             <div class="contact-meta">
               <div class="avatar-circle" style="width:38px; height:38px; font-size:14px">${renderAvatarContent(id)}</div>
               <div style="min-width:0">
-                <strong style="display:block; font-size:13.5px">${titleLabel} ${chat.pinned ? "📌" : ""} ${chat.lockPin ? "🔒" : ""}</strong>
+                <strong style="display:flex; align-items:center; gap:5px; font-size:13.5px">${titleLabel} ${chat.pinned ? pinSvg : ""} ${chat.lockPin ? lockSvg : ""}</strong>
                 <div class="contact-last-msg gulzar-bidi" dir="auto">${preview}</div>
               </div>
             </div>
@@ -4007,7 +4404,7 @@
               ? getTickSvg(m.status || "sent")
               : "";
           const starHtml = m.starred
-            ? `<span class="msg-meta-tag">⭐</span>`
+            ? `<span class="msg-meta-tag">★</span>`
             : "";
           const editHtml = m.edited
             ? `<span class="msg-meta-tag">(edited)</span>`
@@ -4022,11 +4419,11 @@
 
           if (m.viewOnce) {
             if (m.sender === "me") {
-              div.innerHTML = `${quoteHtml}<div class="view-once-pill">1️⃣ آپ نے View Once تصویر بھیجی</div>${footerTag}`;
+              div.innerHTML = `${quoteHtml}<div class="view-once-pill">آپ نے View Once تصویر بھیجی</div>${footerTag}`;
             } else if (m.opened) {
-              div.innerHTML = `${quoteHtml}<div class="view-once-pill opened">1️⃣ یہ تصویر دیکھی جا چکی ہے</div>${footerTag}`;
+              div.innerHTML = `${quoteHtml}<div class="view-once-pill opened">یہ تصویر دیکھی جا چکی ہے</div>${footerTag}`;
             } else {
-              div.innerHTML = `${quoteHtml}<div class="view-once-pill" onclick="event.stopPropagation(); openViewOncePhoto(${idx})">1️⃣ تصویر دیکھنے کے لیے کلک کریں</div>${footerTag}`;
+              div.innerHTML = `${quoteHtml}<div class="view-once-pill" onclick="event.stopPropagation(); openViewOncePhoto(${idx})">تصویر دیکھنے کے لیے کلک کریں</div>${footerTag}`;
             }
           } else if (m.type === "text") {
             div.innerHTML = `${quoteHtml}<span class="msg-body" dir="auto">${linkifySafe(m.content)}</span>${footerTag}`;
@@ -4038,11 +4435,11 @@
                 <button class="voice-speed-btn" onclick="toggleVoiceSpeed(this, '${audId}')">1x</button>
               </div>${footerTag}`;
           } else if (m.type === "image") {
-            div.innerHTML = `${quoteHtml}<img src="${m.content}" alt="${m.fileName}" loading="lazy" style="max-width:100%; border-radius:12px"><a href="${m.content}" download="${m.fileName}" onclick="event.stopPropagation()" style="color:var(--accent); font-size:12px">⬇️ ڈاؤن لوڈ</a>${footerTag}`;
+            div.innerHTML = `${quoteHtml}<img src="${m.content}" alt="${m.fileName}" loading="lazy" style="max-width:100%; border-radius:12px"><a href="${m.content}" download="${m.fileName}" onclick="event.stopPropagation()" style="color:var(--accent); font-size:12px">ڈاؤن لوڈ</a>${footerTag}`;
           } else if (m.type === "video") {
             div.innerHTML = `${quoteHtml}<video controls playsinline preload="none" src="${m.content}" style="max-width:230px; border-radius:12px"></video>${footerTag}`;
           } else {
-            div.innerHTML = `${quoteHtml}<a href="${m.content}" download="${m.fileName}" onclick="event.stopPropagation()" style="color:var(--accent)">📄 ${m.fileName}</a>${footerTag}`;
+            div.innerHTML = `${quoteHtml}<a href="${m.content}" download="${m.fileName}" onclick="event.stopPropagation()" style="color:var(--accent)">${m.fileName}</a>${footerTag}`;
           }
           box.appendChild(div);
         });
@@ -4051,4 +4448,3 @@
     </script>
   </body>
 </html>
-0
