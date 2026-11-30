@@ -15,7 +15,7 @@
     <title>ITMS Messenger — Ultra Pro Edition | امیر مسلم</title>
     <meta
       name="description"
-      content="ITMS Messenger — امیر مسلم کی جانب سے جدید الٹرا گلاس ڈیزائن، اردو اور انگلش سپورٹ، وائس نوٹس، اور تیز رفتار میسجنگ ایپ۔"
+      content="ITMS Messenger — امیر مسلم کی جانب سے جدید 3D لیکوئڈ گلاس ڈیزائن، وائس چینجر، اردو اور انگلش سپورٹ، اور تیز رفتار میسجنگ ایپ۔"
     />
     <meta
       name="keywords"
@@ -48,7 +48,7 @@
     />
     <meta
       property="og:description"
-      content="جدید الٹرا گلاس ڈیزائن، اردو سپورٹ، وائس نوٹس اور فائل شیئرنگ کے ساتھ ITMS Messenger۔"
+      content="جدید 3D لیکوئڈ گلاس ڈیزائن، وائس چینجر، اردو سپورٹ اور فائل شیئرنگ کے ساتھ ITMS Messenger۔"
     />
     <meta
       property="og:image"
@@ -98,34 +98,23 @@
     <style>
       :root {
         --bg-base: #070b14;
-        --bg-gradient:
-          radial-gradient(
-            circle at 12% 10%,
-            rgba(14, 165, 233, 0.14),
-            transparent 42%
-          ),
-          radial-gradient(
-            circle at 88% 85%,
-            rgba(99, 102, 241, 0.12),
-            transparent 45%
-          );
-        --glass-bg: rgba(13, 19, 33, 0.78);
-        --glass-card: rgba(23, 32, 52, 0.7);
-        --glass-header: rgba(10, 15, 27, 0.9);
-        --glass-border: rgba(255, 255, 255, 0.1);
-        --glass-specular: rgba(255, 255, 255, 0.18);
-        --glass-highlight: rgba(255, 255, 255, 0.07);
+        --glass-bg: rgba(13, 19, 33, 0.72);
+        --glass-card: rgba(23, 32, 52, 0.65);
+        --glass-header: rgba(10, 15, 27, 0.86);
+        --glass-border: rgba(255, 255, 255, 0.12);
+        --glass-specular: rgba(255, 255, 255, 0.22);
+        --glass-highlight: rgba(255, 255, 255, 0.08);
         --text-primary: #f8fafc;
         --text-secondary: #94a3b8;
         --accent: #38bdf8;
         --accent-grad: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
         --sent-bubble: linear-gradient(
           135deg,
-          rgba(14, 116, 144, 0.55) 0%,
-          rgba(30, 64, 175, 0.62) 100%
+          rgba(14, 116, 144, 0.58) 0%,
+          rgba(30, 64, 175, 0.65) 100%
         );
         --recv-bubble: rgba(30, 41, 59, 0.75);
-        --input-bg: rgba(15, 23, 42, 0.88);
+        --input-bg: rgba(15, 23, 42, 0.85);
         --danger: #fb7185;
         --success: #34d399;
         --warning: #fbbf24;
@@ -137,85 +126,66 @@
       }
 
       [data-theme="light"] {
-        --bg-base: #eef2f6;
-        --bg-gradient:
-          radial-gradient(
-            circle at 15% 15%,
-            rgba(14, 165, 233, 0.14),
-            transparent 45%
-          ),
-          radial-gradient(
-            circle at 85% 80%,
-            rgba(16, 185, 129, 0.1),
-            transparent 45%
-          );
-        --glass-bg: rgba(255, 255, 255, 0.84);
-        --glass-card: rgba(241, 245, 249, 0.88);
-        --glass-header: rgba(248, 250, 252, 0.94);
-        --glass-border: rgba(15, 23, 42, 0.09);
-        --glass-specular: rgba(255, 255, 255, 0.95);
+        --bg-base: #e6eef8;
+        --glass-bg: rgba(255, 255, 255, 0.76);
+        --glass-card: rgba(241, 245, 249, 0.84);
+        --glass-header: rgba(248, 250, 252, 0.9);
+        --glass-border: rgba(15, 23, 42, 0.1);
+        --glass-specular: rgba(255, 255, 255, 0.96);
         --glass-highlight: rgba(2, 132, 199, 0.08);
         --text-primary: #0f172a;
         --text-secondary: #475569;
         --accent: #0284c7;
         --accent-grad: linear-gradient(135deg, #0284c7 0%, #1d4ed8 100%);
-        --sent-bubble: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
-        --recv-bubble: #ffffff;
-        --input-bg: #f1f5f9;
+        --sent-bubble: linear-gradient(
+          135deg,
+          rgba(219, 234, 254, 0.92) 0%,
+          rgba(191, 219, 254, 0.95) 100%
+        );
+        --recv-bubble: rgba(255, 255, 255, 0.92);
+        --input-bg: rgba(241, 245, 249, 0.92);
         --tick-seen: #0284c7;
-        --shadow-glass: 0 18px 45px rgba(15, 23, 42, 0.09);
+        --shadow-glass: 0 18px 45px rgba(15, 23, 42, 0.1);
       }
 
       [data-theme="emerald"] {
         --bg-base: #041311;
-        --bg-gradient:
-          radial-gradient(
-            circle at 18% 12%,
-            rgba(16, 185, 129, 0.16),
-            transparent 45%
-          ),
-          radial-gradient(
-            circle at 85% 85%,
-            rgba(245, 158, 11, 0.1),
-            transparent 45%
-          );
-        --glass-bg: rgba(8, 26, 23, 0.82);
-        --glass-card: rgba(14, 40, 35, 0.72);
-        --glass-header: rgba(6, 20, 18, 0.92);
-        --glass-border: rgba(52, 211, 153, 0.15);
-        --glass-specular: rgba(251, 191, 36, 0.25);
-        --glass-highlight: rgba(16, 185, 129, 0.08);
+        --glass-bg: rgba(8, 26, 23, 0.76);
+        --glass-card: rgba(14, 40, 35, 0.68);
+        --glass-header: rgba(6, 20, 18, 0.88);
+        --glass-border: rgba(52, 211, 153, 0.16);
+        --glass-specular: rgba(251, 191, 36, 0.28);
+        --glass-highlight: rgba(16, 185, 129, 0.09);
         --text-primary: #ecfdf5;
         --text-secondary: #99f6e4;
         --accent: #10b981;
         --accent-grad: linear-gradient(135deg, #059669 0%, #0d9488 100%);
         --sent-bubble: linear-gradient(
           135deg,
-          rgba(5, 150, 105, 0.48) 0%,
-          rgba(13, 148, 136, 0.55) 100%
+          rgba(5, 150, 105, 0.5) 0%,
+          rgba(13, 148, 136, 0.58) 100%
         );
         --recv-bubble: rgba(15, 42, 37, 0.78);
-        --input-bg: rgba(7, 24, 21, 0.9);
+        --input-bg: rgba(7, 24, 21, 0.88);
         --tick-seen: #fbbf24;
         --shadow-glass: 0 22px 55px rgba(0, 0, 0, 0.65);
       }
 
       [data-theme="amoled"] {
-        --bg-base: #000000;
-        --bg-gradient: none;
-        --glass-bg: rgba(10, 10, 12, 0.94);
-        --glass-card: rgba(20, 20, 24, 0.88);
-        --glass-header: rgba(8, 8, 10, 0.96);
-        --glass-border: rgba(255, 255, 255, 0.11);
-        --glass-specular: rgba(255, 255, 255, 0.16);
-        --glass-highlight: rgba(255, 255, 255, 0.06);
+        --bg-base: #020305;
+        --glass-bg: rgba(10, 10, 14, 0.84);
+        --glass-card: rgba(20, 20, 26, 0.82);
+        --glass-header: rgba(8, 8, 12, 0.92);
+        --glass-border: rgba(255, 255, 255, 0.12);
+        --glass-specular: rgba(255, 255, 255, 0.18);
+        --glass-highlight: rgba(255, 255, 255, 0.07);
         --text-primary: #ffffff;
         --text-secondary: #9ca3af;
         --accent: #38bdf8;
         --accent-grad: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
-        --sent-bubble: rgba(2, 132, 199, 0.34);
-        --recv-bubble: rgba(26, 26, 30, 0.92);
-        --input-bg: #111114;
+        --sent-bubble: rgba(2, 132, 199, 0.36);
+        --recv-bubble: rgba(26, 26, 32, 0.88);
+        --input-bg: #111116;
         --tick-seen: #38bdf8;
         --shadow-glass: 0 24px 60px rgba(0, 0, 0, 0.95);
       }
@@ -243,7 +213,6 @@
       html,
       body {
         background: var(--bg-base);
-        background-image: var(--bg-gradient);
         color: var(--text-primary);
         height: 100%;
         height: 100dvh;
@@ -251,6 +220,114 @@
         transition:
           background 0.35s ease,
           color 0.25s ease;
+      }
+
+      /* 3D Animated Floating Liquid Orbs & Ambient Glows */
+      .liquid-stage {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        overflow: hidden;
+        pointer-events: none;
+      }
+      .glow-blob {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(75px);
+        opacity: 0.45;
+        animation: driftGlow 16s ease-in-out infinite alternate;
+      }
+      .glow-1 {
+        width: 380px;
+        height: 380px;
+        background: #0284c7;
+        top: -60px;
+        left: -40px;
+      }
+      .glow-2 {
+        width: 340px;
+        height: 340px;
+        background: #7c3aed;
+        bottom: -50px;
+        right: 8%;
+        animation-delay: -5s;
+      }
+      .glow-3 {
+        width: 290px;
+        height: 290px;
+        background: #10b981;
+        top: 38%;
+        left: 42%;
+        animation-delay: -9s;
+      }
+
+      .orb-3d {
+        position: absolute;
+        border-radius: 50%;
+        box-shadow:
+          inset -6px -6px 16px rgba(0, 0, 0, 0.45),
+          inset 6px 6px 14px rgba(255, 255, 255, 0.55),
+          0 12px 28px rgba(0, 0, 0, 0.35);
+        animation: floatOrb 12s ease-in-out infinite alternate;
+      }
+      .orb-1 {
+        width: 34px;
+        height: 34px;
+        background: radial-gradient(circle at 30% 30%, #f472b6, #db2777);
+        top: 18%;
+        left: 54%;
+      }
+      .orb-2 {
+        width: 28px;
+        height: 28px;
+        background: radial-gradient(circle at 30% 30%, #34d399, #059669);
+        top: 28%;
+        right: 16%;
+        animation-delay: -3s;
+      }
+      .orb-3 {
+        width: 38px;
+        height: 38px;
+        background: radial-gradient(circle at 30% 30%, #38bdf8, #1d4ed8);
+        top: 52%;
+        right: 20%;
+        animation-delay: -6s;
+      }
+      .orb-4 {
+        width: 24px;
+        height: 24px;
+        background: radial-gradient(circle at 30% 30%, #fbbf24, #d97706);
+        bottom: 22%;
+        left: 48%;
+        animation-delay: -2s;
+      }
+      .orb-5 {
+        width: 30px;
+        height: 30px;
+        background: radial-gradient(circle at 30% 30%, #a78bfa, #6d28d9);
+        bottom: 25%;
+        left: 60%;
+        animation-delay: -8s;
+      }
+
+      @keyframes driftGlow {
+        0% {
+          transform: translate(0, 0) scale(1);
+        }
+        100% {
+          transform: translate(45px, 35px) scale(1.12);
+        }
+      }
+      @keyframes floatOrb {
+        0% {
+          transform: translateY(0px) translateX(0px) rotate(0deg);
+        }
+        50% {
+          transform: translateY(-22px) translateX(14px) rotate(12deg);
+        }
+        100% {
+          transform: translateY(14px) translateX(-16px) rotate(-8deg);
+        }
       }
 
       .glass-panel {
@@ -363,8 +440,8 @@
         align-items: center;
         z-index: 250;
         padding: 20px;
-        background: rgba(5, 8, 17, 0.85);
-        backdrop-filter: blur(28px);
+        background: rgba(5, 8, 17, 0.65);
+        backdrop-filter: blur(22px);
       }
       #pin-lock-screen {
         display: none;
@@ -591,7 +668,7 @@
         background-size: cover;
         background-position: center;
         filter: blur(var(--wp-blur));
-        opacity: 0.38;
+        opacity: 0.35;
         pointer-events: none;
       }
 
@@ -666,7 +743,7 @@
         border-radius: 10px;
       }
 
-      /* Dropdown Menus (Header 3-Dots & Input Plus) */
+      /* Dropdown Menus */
       .dropdown-popover {
         display: none;
         position: absolute;
@@ -736,6 +813,7 @@
       }
       .watermark-card {
         background: var(--glass-card);
+        backdrop-filter: blur(18px);
         border: 1px solid var(--glass-border);
         padding: 26px 32px;
         border-radius: 26px;
@@ -753,7 +831,6 @@
         gap: 13px;
       }
 
-      /* Scroll to Bottom Floating Pill */
       #scroll-bottom-btn {
         display: none;
         position: absolute;
@@ -782,6 +859,7 @@
         position: relative;
         cursor: pointer;
         border: 1px solid var(--glass-border);
+        backdrop-filter: blur(12px);
       }
       @keyframes msgPop {
         from {
@@ -916,6 +994,28 @@
         font-weight: 700;
       }
 
+      /* Voice Changer Mode Pill */
+      .voice-mode-pill {
+        background: var(--glass-card);
+        color: var(--accent);
+        border: 1px solid var(--glass-border);
+        padding: 0 9px;
+        height: 36px;
+        border-radius: 18px;
+        font-size: 11.5px;
+        font-weight: 700;
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      .voice-mode-pill.fx-active {
+        background: rgba(244, 114, 182, 0.2);
+        border-color: #f472b6;
+        color: #f472b6;
+      }
+
       /* Floating WhatsApp Action & Reaction Menu */
       #reaction-picker {
         display: none;
@@ -1003,7 +1103,7 @@
         overflow-y: auto;
       }
 
-      /* Clean WhatsApp-Style Input Area */
+      /* Clean Input Area */
       .input-area {
         position: relative;
         z-index: 10;
@@ -1012,13 +1112,14 @@
         background: var(--glass-header);
         border-top: 1px solid var(--glass-border);
         display: flex;
-        gap: 7px;
+        gap: 6px;
         align-items: center;
         flex-shrink: 0;
       }
       .input-area input[type="text"] {
         margin: 0;
         flex: 1;
+        min-width: 80px;
         padding: 9px 14px;
         border-radius: 20px;
         font-size: 14px;
@@ -1256,6 +1357,18 @@
   </head>
 
   <body onclick="closeAllPopups()">
+    <!-- 3D Animated Liquid Glass Orbs & Glows -->
+    <div class="liquid-stage">
+      <div class="glow-blob glow-1"></div>
+      <div class="glow-blob glow-2"></div>
+      <div class="glow-blob glow-3"></div>
+      <div class="orb-3d orb-1"></div>
+      <div class="orb-3d orb-2"></div>
+      <div class="orb-3d orb-3"></div>
+      <div class="orb-3d orb-4"></div>
+      <div class="orb-3d orb-5"></div>
+    </div>
+
     <input
       type="file"
       id="dp-file-input"
@@ -1554,7 +1667,7 @@
               </div>
               <div style="min-width: 0">
                 <div style="display: flex; align-items: center; gap: 6px">
-                  <strong id="display-my-id" style="font-size: 15px"></strong>
+                  <strong id="display-my-id" style="font-size: 14.5px"></strong>
                   <span class="mini-brand-badge"
                     ><img
                       src="images/itms.png"
@@ -1579,7 +1692,6 @@
               </div>
             </div>
             <div class="header-actions">
-              <!-- Admin Crown SVG -->
               <button
                 id="admin-open-btn"
                 class="icon-btn"
@@ -1602,7 +1714,6 @@
                   <path d="M2 4l3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14" />
                 </svg>
               </button>
-              <!-- Starred SVG -->
               <button
                 class="icon-btn"
                 style="width: 34px; height: 34px"
@@ -1620,7 +1731,6 @@
                   />
                 </svg>
               </button>
-              <!-- Settings Gear SVG -->
               <button
                 class="icon-btn"
                 style="width: 34px; height: 34px"
@@ -1639,7 +1749,6 @@
                   />
                 </svg>
               </button>
-              <!-- Logout Power SVG -->
               <button
                 class="icon-btn"
                 style="width: 34px; height: 34px; color: var(--danger)"
@@ -1728,7 +1837,6 @@
         <div class="chat-area">
           <div id="chat-wallpaper-layer"></div>
 
-          <!-- Global Admin Broadcast Banner -->
           <div id="global-announcement">
             <span id="announcement-text"></span>
             <button
@@ -1740,7 +1848,6 @@
             </button>
           </div>
 
-          <!-- Clean & Uncluttered Chat Header (Audio Call, Video Call, More Menu) -->
           <div class="chat-header">
             <div style="display: flex; align-items: center; min-width: 0">
               <button class="back-btn" onclick="closeChatMobile()">←</button>
@@ -1780,7 +1887,6 @@
               id="call-btns"
               style="display: none; gap: 7px; align-items: center"
             >
-              <!-- Audio Call SVG -->
               <button
                 class="icon-btn"
                 onclick="startCall(false)"
@@ -1797,7 +1903,6 @@
                   />
                 </svg>
               </button>
-              <!-- Video Call SVG -->
               <button
                 class="icon-btn"
                 onclick="startCall(true)"
@@ -1813,7 +1918,6 @@
                   <rect x="1" y="5" width="15" height="14" rx="2" ry="2" />
                 </svg>
               </button>
-              <!-- Three Dots More Menu SVG -->
               <button
                 class="icon-btn"
                 onclick="toggleHeaderMoreMenu(event)"
@@ -1833,7 +1937,6 @@
             </div>
           </div>
 
-          <!-- Header 3-Dots Dropdown Menu (Search, Pin, Lock, Export, Clear, Delete) -->
           <div
             id="header-more-menu"
             class="dropdown-popover"
@@ -1956,7 +2059,6 @@
             </button>
           </div>
 
-          <!-- Pinned Message Top Banner -->
           <div id="pinned-msg-banner" onclick="scrollToPinnedMessage()">
             <span
               id="pinned-msg-text"
@@ -1978,7 +2080,6 @@
             </button>
           </div>
 
-          <!-- In-Chat Search Bar -->
           <div id="in-chat-search-bar">
             <input
               type="text"
@@ -1993,7 +2094,6 @@
 
           <div id="compress-banner">فائل ہلکی ہو رہی ہے...</div>
 
-          <!-- Empty State ITMS Brand Watermark -->
           <div id="empty-chat-watermark">
             <div class="watermark-card">
               <div class="brand-logo" style="width: 74px; height: 74px">
@@ -2014,7 +2114,7 @@
                   margin-bottom: 12px;
                 "
               >
-                الٹرا لو-ڈیٹا، تیز رفتار اور محفوظ پیغام رسانی
+                الٹرا لو-ڈیٹا، وائس چینجر اور محفوظ پیغام رسانی
               </p>
               <div
                 style="
@@ -2047,7 +2147,6 @@
             </svg>
           </button>
 
-          <!-- Reply Preview Bar -->
           <div id="reply-preview-bar">
             <div style="min-width: 0">
               <strong style="color: var(--accent); font-size: 11.5px"
@@ -2072,13 +2171,9 @@
             </button>
           </div>
 
-          <!-- Quick Replies Drawer -->
           <div id="quick-replies-drawer"></div>
-
-          <!-- Quick Emoji Drawer -->
           <div id="emoji-drawer"></div>
 
-          <!-- Plus (+) Attachment Popover Menu -->
           <div
             id="attach-plus-menu"
             class="dropdown-popover"
@@ -2141,7 +2236,7 @@
             </button>
           </div>
 
-          <!-- Clean & Balanced Input Area (Emoji + Plus + Text + Mic + Send) -->
+          <!-- Input Bar with Voice Changer Mode Button -->
           <div class="input-area">
             <input
               type="file"
@@ -2149,7 +2244,6 @@
               style="display: none"
               onchange="sendFile()"
             />
-            <!-- Emoji Smile SVG -->
             <button
               class="icon-btn"
               onclick="toggleEmojiDrawer()"
@@ -2167,7 +2261,6 @@
                 <line x1="15" y1="9" x2="15.01" y2="9" />
               </svg>
             </button>
-            <!-- Plus (+) Menu SVG -->
             <button
               class="icon-btn"
               onclick="toggleAttachPlusMenu(event)"
@@ -2191,7 +2284,30 @@
               oninput="onMessageInputChange()"
               onkeypress="handleInputKey(event)"
             />
-            <!-- Mic SVG -->
+            <!-- Voice Changer Toggle Button -->
+            <button
+              class="voice-mode-pill"
+              id="voice-mode-btn"
+              onclick="cycleVoiceChangerMode()"
+              title="آواز تبدیل کریں: نارمل / لڑکی / بچہ"
+            >
+              <svg
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+              >
+                <path d="M2 10v3" />
+                <path d="M6 6v11" />
+                <path d="M10 3v18" />
+                <path d="M14 8v7" />
+                <path d="M18 5v13" />
+                <path d="M22 10v3" />
+              </svg>
+              <span id="voice-mode-label">نارمل</span>
+            </button>
             <button
               class="icon-btn"
               id="mic-btn"
@@ -2361,7 +2477,7 @@
           <h4>انٹرفیس تھیم، وال پیپر اور فونٹ</h4>
           <div class="theme-grid">
             <div class="theme-chip" id="th-dark" onclick="setTheme('dark')">
-              iOS Frosted Dark
+              3D Liquid Dark
             </div>
             <div class="theme-chip" id="th-light" onclick="setTheme('light')">
               Crystal Light
@@ -2619,11 +2735,11 @@
       const FIREBASE_USERS_URL = `${FIREBASE_BASE}/users.json`;
       const FIREBASE_PROFILES_URL = `${FIREBASE_BASE}/profiles.json`;
       const FIREBASE_ANNOUNCE_URL = `${FIREBASE_BASE}/announcement.json`;
-      const ADMIN_USERNAME = "ameer";
+      const ADMIN_USERNAME = "ameermuslim";
       const ADMIN_DEFAULT_PASS = "1234";
 
       let ALLOWED_USERS = {
-        ameer: "1234",
+        ameermuslim: "1234",
         ali: "1234",
         ishaq: "1234",
         waseem: "1234",
@@ -2656,6 +2772,8 @@
       let lastTypingSent = 0;
       let typingResetTimer = null;
 
+      /* Voice Changer Modes: normal | girl | kid */
+      let voiceChangerMode = "normal";
       let mediaRecorder = null;
       let audioChunks = [];
       let audioStream = null;
@@ -2717,6 +2835,101 @@
           unavailable: "Member is not in the authorized list!",
         },
       };
+
+      function cycleVoiceChangerMode() {
+        const order = ["normal", "girl", "kid"];
+        const labels = { normal: "نارمل", girl: "لڑکی", kid: "بچہ" };
+        voiceChangerMode =
+          order[(order.indexOf(voiceChangerMode) + 1) % order.length];
+        const btn = document.getElementById("voice-mode-btn");
+        document.getElementById("voice-mode-label").innerText =
+          labels[voiceChangerMode];
+        if (voiceChangerMode === "normal") btn.classList.remove("fx-active");
+        else btn.classList.add("fx-active");
+      }
+
+      /* Client-Side Zero-Data Voice Pitch Shifter (Girl / Kid Voice) */
+      async function transformVoicePitch(audioBlob, mode) {
+        if (mode === "normal") return audioBlob;
+        try {
+          const pitchRate = mode === "girl" ? 1.32 : 1.58;
+          const arrayBuf = await audioBlob.arrayBuffer();
+          const decodeCtx = new (
+            window.AudioContext || window.webkitAudioContext
+          )();
+          const decoded = await decodeCtx.decodeAudioData(arrayBuf);
+          const newLength = Math.ceil(decoded.length / pitchRate);
+          const offlineCtx = new OfflineAudioContext(
+            1,
+            newLength,
+            decoded.sampleRate,
+          );
+
+          const src = offlineCtx.createBufferSource();
+          src.buffer = decoded;
+          src.playbackRate.value = pitchRate;
+
+          /* Soft bright tone filter so Girl/Kid voice sounds natural and clear */
+          const filter = offlineCtx.createBiquadFilter();
+          filter.type = "peaking";
+          filter.frequency.value = mode === "girl" ? 2600 : 3200;
+          filter.gain.value = 5;
+
+          src.connect(filter);
+          filter.connect(offlineCtx.destination);
+          src.start(0);
+
+          const rendered = await offlineCtx.startRendering();
+          return audioBufferToWavBlob(rendered);
+        } catch (e) {
+          return audioBlob;
+        }
+      }
+
+      function audioBufferToWavBlob(buffer) {
+        const numOfChan = 1;
+        const length = buffer.length * numOfChan * 2 + 44;
+        const out = new ArrayBuffer(length);
+        const view = new DataView(out);
+        const sampleRate = buffer.sampleRate;
+        let offset = 0;
+
+        function writeString(s) {
+          for (let i = 0; i < s.length; i++)
+            view.setUint8(offset + i, s.charCodeAt(i));
+          offset += s.length;
+        }
+        writeString("RIFF");
+        view.setUint32(offset, length - 8, true);
+        offset += 4;
+        writeString("WAVE");
+        writeString("fmt ");
+        view.setUint32(offset, 16, true);
+        offset += 4;
+        view.setUint16(offset, 1, true);
+        offset += 2;
+        view.setUint16(offset, numOfChan, true);
+        offset += 2;
+        view.setUint32(offset, sampleRate, true);
+        offset += 4;
+        view.setUint32(offset, sampleRate * 2, true);
+        offset += 4;
+        view.setUint16(offset, 2, true);
+        offset += 2;
+        view.setUint16(offset, 16, true);
+        offset += 2;
+        writeString("data");
+        view.setUint32(offset, length - offset - 4, true);
+        offset += 4;
+
+        const channel = buffer.getChannelData(0);
+        for (let i = 0; i < channel.length; i++) {
+          const s = Math.max(-1, Math.min(1, channel[i]));
+          view.setInt16(offset, s < 0 ? s * 0x8000 : s * 0x7fff, true);
+          offset += 2;
+        }
+        return new Blob([out], { type: "audio/wav" });
+      }
 
       function closeAllPopups() {
         document.getElementById("reaction-picker").style.display = "none";
@@ -2859,6 +3072,7 @@
           const data = await res.json();
           if (data && typeof data === "object") {
             trackDataBytes(data);
+            if (data.ameer && !data.ameermuslim) data.ameermuslim = data.ameer;
             USER_PROFILES = data;
             localStorage.setItem(
               "itms_profiles_cache",
@@ -2993,11 +3207,20 @@
         try {
           const db = await openDB();
           return new Promise((resolve) => {
-            const req = db
+            const store = db
               .transaction("chats", "readonly")
-              .objectStore("chats")
-              .get("history_" + currentUsername);
-            req.onsuccess = () => resolve(req.result || {});
+              .objectStore("chats");
+            const req = store.get("history_" + currentUsername);
+            req.onsuccess = () => {
+              if (req.result && Object.keys(req.result).length > 0)
+                return resolve(req.result);
+              /* Auto-migrate old 'ameer' history to 'ameermuslim' */
+              if (currentUsername === ADMIN_USERNAME) {
+                const legacyReq = store.get("history_ameer");
+                legacyReq.onsuccess = () => resolve(legacyReq.result || {});
+                legacyReq.onerror = () => resolve({});
+              } else resolve({});
+            };
             req.onerror = () => resolve({});
           });
         } catch (e) {
@@ -3032,9 +3255,21 @@
         try {
           const res = await fetch(FIREBASE_USERS_URL);
           const data = await res.json();
-          if (data && typeof data === "object" && Object.keys(data).length > 0)
-            ALLOWED_USERS = data;
-          else {
+          if (
+            data &&
+            typeof data === "object" &&
+            Object.keys(data).length > 0
+          ) {
+            /* Migrate old admin key 'ameer' to 'ameermuslim' automatically */
+            if (data.ameer) {
+              if (!data[ADMIN_USERNAME]) data[ADMIN_USERNAME] = data.ameer;
+              delete data.ameer;
+              ALLOWED_USERS = data;
+              await saveUsersToCloud();
+            } else {
+              ALLOWED_USERS = data;
+            }
+          } else {
             ALLOWED_USERS = {
               [ADMIN_USERNAME]: ADMIN_DEFAULT_PASS,
               ali: "1234",
@@ -3076,8 +3311,12 @@
         if (window.location.protocol !== "file:") {
           document.getElementById("demo-btn").style.display = "none";
           await syncUsersFromCloud();
-          const savedUser = localStorage.getItem("itms_saved_user");
+          let savedUser = localStorage.getItem("itms_saved_user");
           const savedPass = localStorage.getItem("itms_saved_pass");
+          if (savedUser === "ameer") {
+            savedUser = ADMIN_USERNAME;
+            localStorage.setItem("itms_saved_user", ADMIN_USERNAME);
+          }
           if (
             savedUser &&
             savedPass &&
@@ -3156,6 +3395,10 @@
       }
 
       function ensureSavedNotesChat() {
+        if (chatHistory.ameer && !chatHistory[ADMIN_USERNAME]) {
+          chatHistory[ADMIN_USERNAME] = chatHistory.ameer;
+          delete chatHistory.ameer;
+        }
         if (!chatHistory[currentUsername]) {
           chatHistory[currentUsername] = {
             name: currentUsername,
@@ -3178,7 +3421,7 @@
 
       function launchInstantPreview() {
         isPreviewMode = true;
-        currentUsername = "ameer";
+        currentUsername = ADMIN_USERNAME;
         ensureSavedNotesChat();
         chatHistory.ishaq = {
           name: "ishaq",
@@ -3187,7 +3430,7 @@
               msgId: "d1",
               type: "text",
               content:
-                "السلام علیکم امیر بھائی! نیا انٹرفیس اور SVG آئیکنز بالکل صاف ستھرے لگ رہے ہیں۔",
+                "السلام علیکم امیر بھائی! 3D اینیمیشن اور وائس چینجر فیچر زبردست ہیں۔",
               sender: "them",
               ts: Date.now() - 60000,
               reaction: "❤️",
@@ -3196,7 +3439,7 @@
               msgId: "d2",
               type: "text",
               content:
-                "وعلیکم السلام! کسی بھی میسج پر کلک کر کے Reply، Edit یا Star آزمائیں۔",
+                "وعلیکم السلام! مائیک کے ساتھ نارمل/لڑکی/بچہ بٹن دبا کر وائس میسج آزمائیں۔",
               sender: "me",
               ts: Date.now() - 20000,
               status: "seen",
@@ -3205,7 +3448,7 @@
         };
         document.getElementById("login-screen").style.display = "none";
         document.getElementById("app-wrapper").style.display = "flex";
-        document.getElementById("display-my-id").innerText = "ameer";
+        document.getElementById("display-my-id").innerText = ADMIN_USERNAME;
         document.getElementById("admin-open-btn").style.display = "inline-flex";
         refreshAllAvatars();
         selectChat("ishaq");
@@ -3313,6 +3556,7 @@
                 type: item.type,
                 content: item.content,
                 fileName: item.fileName,
+                voiceFx: item.voiceFx || "",
                 replyTo: item.replyTo || null,
                 viewOnce: item.viewOnce || false,
                 opened: false,
@@ -4276,16 +4520,32 @@
               mediaRecorder.ondataavailable = (e) => {
                 if (e.data && e.data.size > 0) audioChunks.push(e.data);
               };
-              mediaRecorder.onstop = () => {
-                const blob = new Blob(audioChunks, {
+              mediaRecorder.onstop = async () => {
+                const rawBlob = new Blob(audioChunks, {
                   type: mediaRecorder.mimeType || "audio/mp4",
                 });
                 audioStream.getTracks().forEach((t) => t.stop());
-                if (blob.size < 400) return;
+                if (rawBlob.size < 400) return;
+
+                const activeMode = voiceChangerMode;
+                const finalBlob = await transformVoicePitch(
+                  rawBlob,
+                  activeMode,
+                );
+                const fxLabels = {
+                  normal: "",
+                  girl: "لڑکی کی آواز",
+                  kid: "بچے کی آواز",
+                };
+
                 const reader = new FileReader();
                 reader.onload = () =>
-                  sendPayload({ type: "audio", content: reader.result });
-                reader.readAsDataURL(blob);
+                  sendPayload({
+                    type: "audio",
+                    content: reader.result,
+                    voiceFx: fxLabels[activeMode],
+                  });
+                reader.readAsDataURL(finalBlob);
               };
               mediaRecorder.start(250);
               btn.classList.add("recording");
@@ -4354,7 +4614,10 @@
           let preview = "نیا رابطہ";
           if (lastMsg) {
             if (lastMsg.type === "text") preview = lastMsg.content;
-            else if (lastMsg.type === "audio") preview = "وائس میسج";
+            else if (lastMsg.type === "audio")
+              preview = lastMsg.voiceFx
+                ? `وائس (${lastMsg.voiceFx})`
+                : "وائس میسج";
             else if (lastMsg.viewOnce) preview = "View Once تصویر";
             else if (lastMsg.type === "image") preview = "تصویر";
             else if (lastMsg.type === "video") preview = "ویڈیو";
@@ -4429,7 +4692,10 @@
             div.innerHTML = `${quoteHtml}<span class="msg-body" dir="auto">${linkifySafe(m.content)}</span>${footerTag}`;
           } else if (m.type === "audio") {
             const audId = "aud_" + idx;
-            div.innerHTML = `${quoteHtml}
+            const fxBadge = m.voiceFx
+              ? `<div style="font-size:10.5px; color:var(--accent); font-weight:700; margin-bottom:2px">${m.voiceFx}</div>`
+              : "";
+            div.innerHTML = `${quoteHtml}${fxBadge}
               <div class="voice-player-box" onclick="event.stopPropagation()">
                 <audio id="${audId}" controls playsinline preload="none" src="${m.content}" style="max-width:170px; height:32px"></audio>
                 <button class="voice-speed-btn" onclick="toggleVoiceSpeed(this, '${audId}')">1x</button>
