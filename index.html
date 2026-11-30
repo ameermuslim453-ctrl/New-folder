@@ -15,11 +15,11 @@
     <title>ITMS Messenger — Ultra Pro Edition | امیر مسلم</title>
     <meta
       name="description"
-      content="ITMS Messenger — امیر مسلم کی جانب سے جدید 3D لیکوئڈ گلاس ڈیزائن، وائس چینجر، اردو اور انگلش سپورٹ، اور تیز رفتار میسجنگ ایپ۔"
+      content="ITMS Messenger — امیر مسلم کی جانب سے جدید 3D لیکوئڈ گلاس ڈیزائن، گروپ چیٹ، وائس چینجر، اور تیز رفتار میسجنگ ایپ۔"
     />
     <meta
       name="keywords"
-      content="ITMS Messenger, Ameer Muslim, امیر مسلم, اردو میسنجر, Web Messenger, Chat App"
+      content="ITMS Messenger, Ameer Muslim, امیر مسلم, اردو میسنجر, Web Messenger, Group Chat"
     />
     <meta name="author" content="امیر مسلم" />
     <meta name="application-name" content="ITMS Messenger" />
@@ -48,7 +48,7 @@
     />
     <meta
       property="og:description"
-      content="جدید 3D لیکوئڈ گلاس ڈیزائن، وائس چینجر، اردو سپورٹ اور فائل شیئرنگ کے ساتھ ITMS Messenger۔"
+      content="جدید 3D لیکوئڈ گلاس ڈیزائن، گروپ چیٹ، وائس چینجر اور اردو سپورٹ کے ساتھ ITMS Messenger۔"
     />
     <meta
       property="og:image"
@@ -542,19 +542,20 @@
       }
       .header-actions {
         display: flex;
-        gap: 6px;
+        gap: 5px;
         align-items: center;
       }
 
       /* Sidebar Filter Tabs */
       .filter-tabs {
         display: flex;
-        gap: 6px;
+        gap: 5px;
         padding: 8px 12px 2px;
         flex-shrink: 0;
+        flex-wrap: wrap;
       }
       .filter-tab {
-        padding: 4px 11px;
+        padding: 4px 10px;
         border-radius: 14px;
         font-size: 11.5px;
         background: var(--glass-card);
@@ -575,7 +576,7 @@
       .search-box {
         padding: 8px 12px;
         display: flex;
-        gap: 7px;
+        gap: 6px;
         border-bottom: 1px solid var(--glass-border);
         flex-shrink: 0;
       }
@@ -585,9 +586,9 @@
         font-size: 13px;
       }
       .search-box button {
-        padding: 7px 12px;
+        padding: 7px 11px;
         white-space: nowrap;
-        font-size: 13px;
+        font-size: 12.5px;
       }
 
       .contact-list {
@@ -755,7 +756,7 @@
         box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
         border-radius: 16px;
         padding: 6px;
-        min-width: 195px;
+        min-width: 205px;
         flex-direction: column;
         gap: 3px;
         animation: msgPop 0.16s var(--ios-spring);
@@ -888,6 +889,14 @@
         font-style: italic;
       }
 
+      .group-sender-tag {
+        font-size: 11px;
+        font-weight: 700;
+        color: var(--accent);
+        margin-bottom: 2px;
+        display: block;
+      }
+
       .reply-quote-box {
         background: rgba(0, 0, 0, 0.22);
         border-left: 3px solid var(--accent);
@@ -1011,7 +1020,7 @@
         flex-shrink: 0;
       }
       .voice-mode-pill.fx-active {
-        background: rgba(244, 114, 182, 0.2);
+        background: rgba(244, 114, 182, 0.22);
         border-color: #f472b6;
         color: #f472b6;
       }
@@ -1284,6 +1293,30 @@
         padding: 8px 11px;
         border-radius: 12px;
         margin-bottom: 6px;
+      }
+
+      /* Group Member Select Chips */
+      .member-select-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+        margin-top: 6px;
+      }
+      .member-chip-label {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: var(--input-bg);
+        border: 1px solid var(--glass-border);
+        padding: 6px 11px;
+        border-radius: 12px;
+        font-size: 13px;
+        cursor: pointer;
+      }
+      .member-chip-label input {
+        width: auto;
+        margin: 0;
+        accent-color: var(--accent);
       }
 
       /* Call Overlays */
@@ -1666,8 +1699,8 @@
                 ?
               </div>
               <div style="min-width: 0">
-                <div style="display: flex; align-items: center; gap: 6px">
-                  <strong id="display-my-id" style="font-size: 14.5px"></strong>
+                <div style="display: flex; align-items: center; gap: 5px">
+                  <strong id="display-my-id" style="font-size: 14px"></strong>
                   <span class="mini-brand-badge"
                     ><img
                       src="images/itms.png"
@@ -1692,12 +1725,31 @@
               </div>
             </div>
             <div class="header-actions">
+              <!-- Create Group SVG Button -->
+              <button
+                class="icon-btn"
+                style="width: 33px; height: 33px; color: var(--accent)"
+                onclick="openCreateGroupModal()"
+                title="نیا گروپ بنائیں"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </button>
               <button
                 id="admin-open-btn"
                 class="icon-btn"
                 style="
-                  width: 34px;
-                  height: 34px;
+                  width: 33px;
+                  height: 33px;
                   background: var(--accent-grad);
                   color: #fff;
                   display: none;
@@ -1716,7 +1768,7 @@
               </button>
               <button
                 class="icon-btn"
-                style="width: 34px; height: 34px"
+                style="width: 33px; height: 33px"
                 onclick="openStarredModal()"
                 title="Starred Messages"
               >
@@ -1733,7 +1785,7 @@
               </button>
               <button
                 class="icon-btn"
-                style="width: 34px; height: 34px"
+                style="width: 33px; height: 33px"
                 onclick="openSettingsModal()"
                 title="Settings"
               >
@@ -1751,7 +1803,7 @@
               </button>
               <button
                 class="icon-btn"
-                style="width: 34px; height: 34px; color: var(--danger)"
+                style="width: 33px; height: 33px; color: var(--danger)"
                 onclick="logout()"
                 title="Logout"
               >
@@ -1777,6 +1829,12 @@
             >
             <span
               class="filter-tab"
+              id="tab-groups"
+              onclick="setChatFilter('groups')"
+              >Groups</span
+            >
+            <span
+              class="filter-tab"
               id="tab-unread"
               onclick="setChatFilter('unread')"
               >Unread</span
@@ -1785,22 +1843,8 @@
               class="filter-tab"
               id="tab-pinned"
               onclick="setChatFilter('pinned')"
+              >Pinned</span
             >
-              <svg
-                width="11"
-                height="11"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.2"
-              >
-                <line x1="12" y1="17" x2="12" y2="22" />
-                <path
-                  d="M5 17h14v-1.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V6h1a2 2 0 0 0 0-4H8a2 2 0 0 0 0 4h1v4.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24Z"
-                />
-              </svg>
-              Pinned
-            </span>
           </div>
 
           <div class="search-box">
@@ -1889,6 +1933,7 @@
             >
               <button
                 class="icon-btn"
+                id="hdr-audio-call-btn"
                 onclick="startCall(false)"
                 title="Audio Call"
               >
@@ -1905,6 +1950,7 @@
               </button>
               <button
                 class="icon-btn"
+                id="hdr-video-call-btn"
                 onclick="startCall(true)"
                 title="Video Call"
               >
@@ -1942,6 +1988,28 @@
             class="dropdown-popover"
             onclick="event.stopPropagation()"
           >
+            <button
+              class="menu-row-btn"
+              id="menu-group-info-btn"
+              style="display: none"
+              onclick="
+                closeAllPopups();
+                openGroupInfoModal();
+              "
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+              <span>گروپ ممبرز اور ایڈ کریں</span>
+            </button>
             <button
               class="menu-row-btn"
               onclick="
@@ -2114,8 +2182,20 @@
                   margin-bottom: 12px;
                 "
               >
-                الٹرا لو-ڈیٹا، وائس چینجر اور محفوظ پیغام رسانی
+                گروپ چیٹ، وائس چینجر اور محفوظ پیغام رسانی
               </p>
+              <button
+                class="glass-pill-btn"
+                style="
+                  pointer-events: auto;
+                  margin: 0 auto 12px;
+                  color: var(--accent);
+                  font-weight: 700;
+                "
+                onclick="openCreateGroupModal()"
+              >
+                + نیا گروپ بنائیں
+              </button>
               <div
                 style="
                   font-size: 13.5px;
@@ -2236,7 +2316,7 @@
             </button>
           </div>
 
-          <!-- Input Bar with Voice Changer Mode Button -->
+          <!-- Input Bar with Improved Voice Changer -->
           <div class="input-area">
             <input
               type="file"
@@ -2284,7 +2364,6 @@
               oninput="onMessageInputChange()"
               onkeypress="handleInputKey(event)"
             />
-            <!-- Voice Changer Toggle Button -->
             <button
               class="voice-mode-pill"
               id="voice-mode-btn"
@@ -2336,6 +2415,98 @@
               بھیجیں
             </button>
           </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Create Group Modal -->
+    <div id="create-group-modal" class="modal-overlay">
+      <div class="modal-card glass-panel">
+        <div class="modal-header">
+          <h3 style="font-size: 17px; color: var(--accent)">
+            نیا گروپ بنائیں (Unlimited Members)
+          </h3>
+          <button
+            class="glass-pill-btn"
+            onclick="
+              document.getElementById('create-group-modal').style.display =
+                'none'
+            "
+          >
+            ✕ بند کریں
+          </button>
+        </div>
+        <div class="setting-section">
+          <h4>1. گروپ کا نام رکھیں</h4>
+          <input
+            type="text"
+            id="new-group-title"
+            dir="auto"
+            placeholder="مثلاً: دوستوں کی محفل"
+          />
+        </div>
+        <div class="setting-section">
+          <h4>2. ممبران منتخب کریں (جتنے چاہیں)</h4>
+          <div id="group-member-checkboxes" class="member-select-grid"></div>
+          <div style="display: flex; gap: 6px; margin-top: 10px">
+            <input
+              type="text"
+              id="extra-group-member"
+              placeholder="یا کسی ممبر کا یوزر نیم لکھیں..."
+              autocapitalize="none"
+              style="margin: 0"
+            />
+            <button class="glass-pill-btn" onclick="addCustomMemberChip()">
+              + شامل کریں
+            </button>
+          </div>
+        </div>
+        <button
+          onclick="createGroupNow()"
+          style="width: 100%; padding: 11px; margin-top: 4px"
+        >
+          گروپ بنائیں اور چیٹ شروع کریں
+        </button>
+      </div>
+    </div>
+
+    <!-- Group Info & Add More Members Modal -->
+    <div id="group-info-modal" class="modal-overlay">
+      <div class="modal-card glass-panel">
+        <div class="modal-header">
+          <h3 id="grp-info-title" style="font-size: 17px; color: var(--accent)">
+            گروپ ممبرز
+          </h3>
+          <button
+            class="glass-pill-btn"
+            onclick="
+              document.getElementById('group-info-modal').style.display = 'none'
+            "
+          >
+            ✕ بند کریں
+          </button>
+        </div>
+        <div class="setting-section">
+          <h4>گروپ میں نیا ممبر شامل کریں</h4>
+          <div style="display: flex; gap: 6px">
+            <input
+              type="text"
+              id="add-more-grp-user"
+              placeholder="ممبر کا یوزر نیم لکھیں..."
+              autocapitalize="none"
+              style="margin: 0"
+            />
+            <button
+              onclick="addMoreMemberToActiveGroup()"
+              style="white-space: nowrap"
+            >
+              + ایڈ کریں
+            </button>
+          </div>
+        </div>
+        <div class="setting-section">
+          <h4>موجودہ ممبران کی فہرست</h4>
+          <div id="grp-current-members-list"></div>
         </div>
       </div>
     </div>
@@ -2848,11 +3019,13 @@
         else btn.classList.add("fx-active");
       }
 
-      /* Client-Side Zero-Data Voice Pitch Shifter (Girl / Kid Voice) */
+      /* Upgraded Natural Girl & Kid Voice Pitch Shifter */
       async function transformVoicePitch(audioBlob, mode) {
         if (mode === "normal") return audioBlob;
         try {
-          const pitchRate = mode === "girl" ? 1.32 : 1.58;
+          /* Girl: 1.44x higher pitch + warm feminine vocal formant shaping */
+          /* Kid: 1.62x playful high pitch */
+          const pitchRate = mode === "girl" ? 1.44 : 1.62;
           const arrayBuf = await audioBlob.arrayBuffer();
           const decodeCtx = new (
             window.AudioContext || window.webkitAudioContext
@@ -2869,14 +3042,27 @@
           src.buffer = decoded;
           src.playbackRate.value = pitchRate;
 
-          /* Soft bright tone filter so Girl/Kid voice sounds natural and clear */
-          const filter = offlineCtx.createBiquadFilter();
-          filter.type = "peaking";
-          filter.frequency.value = mode === "girl" ? 2600 : 3200;
-          filter.gain.value = 5;
+          /* Cut heavy male chest bass (< 240Hz) */
+          const highPass = offlineCtx.createBiquadFilter();
+          highPass.type = "highpass";
+          highPass.frequency.value = mode === "girl" ? 240 : 280;
 
-          src.connect(filter);
-          filter.connect(offlineCtx.destination);
+          /* Boost sweet feminine/child vocal clarity (2800Hz - 3400Hz) */
+          const formantBoost = offlineCtx.createBiquadFilter();
+          formantBoost.type = "peaking";
+          formantBoost.frequency.value = mode === "girl" ? 2900 : 3400;
+          formantBoost.Q.value = 1.4;
+          formantBoost.gain.value = 7.5;
+
+          /* Smooth harsh digital hiss (> 6500Hz) */
+          const lowPass = offlineCtx.createBiquadFilter();
+          lowPass.type = "lowpass";
+          lowPass.frequency.value = 6500;
+
+          src.connect(highPass);
+          highPass.connect(formantBoost);
+          formantBoost.connect(lowPass);
+          lowPass.connect(offlineCtx.destination);
           src.start(0);
 
           const rendered = await offlineCtx.startRendering();
@@ -2929,6 +3115,141 @@
           offset += 2;
         }
         return new Blob([out], { type: "audio/wav" });
+      }
+
+      /* ================= GROUP CHAT ENGINE ================= */
+      async function openCreateGroupModal() {
+        await syncUsersFromCloud();
+        const box = document.getElementById("group-member-checkboxes");
+        box.innerHTML = "";
+        const candidates = new Set([
+          ...Object.keys(ALLOWED_USERS),
+          ...Object.keys(chatHistory),
+        ]);
+        candidates.delete(currentUsername);
+
+        candidates.forEach((u) => {
+          if (u.startsWith("grp_")) return;
+          const lbl = document.createElement("label");
+          lbl.className = "member-chip-label";
+          lbl.innerHTML = `<input type="checkbox" value="${u}" /> <span>${u}</span>`;
+          box.appendChild(lbl);
+        });
+        document.getElementById("new-group-title").value = "";
+        document.getElementById("extra-group-member").value = "";
+        document.getElementById("create-group-modal").style.display = "flex";
+      }
+
+      function addCustomMemberChip() {
+        const inp = document.getElementById("extra-group-member");
+        const u = inp.value
+          .trim()
+          .toLowerCase()
+          .replace(/[^a-z0-9_]/g, "");
+        if (!u || u === currentUsername) return;
+        const box = document.getElementById("group-member-checkboxes");
+        if (!box.querySelector(`input[value="${u}"]`)) {
+          const lbl = document.createElement("label");
+          lbl.className = "member-chip-label";
+          lbl.innerHTML = `<input type="checkbox" value="${u}" checked /> <span>${u}</span>`;
+          box.appendChild(lbl);
+        }
+        inp.value = "";
+      }
+
+      async function createGroupNow() {
+        const title = document.getElementById("new-group-title").value.trim();
+        if (!title) return alert("گروپ کا نام درج کریں!");
+        const selected = Array.from(
+          document.querySelectorAll("#group-member-checkboxes input:checked"),
+        ).map((cb) => cb.value);
+        if (selected.length === 0) return alert("کم از کم 1 ممبر منتخب کریں!");
+
+        const allMembers = Array.from(new Set([currentUsername, ...selected]));
+        const groupId =
+          "grp_" + Date.now() + "_" + Math.random().toString(36).substr(2, 4);
+
+        chatHistory[groupId] = {
+          name: title,
+          isGroup: true,
+          members: allMembers,
+          msgs: [
+            {
+              msgId: "grp_init_" + Date.now(),
+              type: "text",
+              content: `${currentUsername} نے "${title}" گروپ بنایا (${allMembers.length} ممبران)`,
+              sender: "me",
+              senderName: currentUsername,
+              ts: Date.now(),
+              status: "seen",
+            },
+          ],
+        };
+
+        await saveHistory();
+        document.getElementById("create-group-modal").style.display = "none";
+        renderContacts();
+        selectChat(groupId);
+
+        /* Notify all group members so the group appears in their sidebar immediately */
+        for (const member of allMembers) {
+          if (member !== currentUsername) {
+            await pushToUserInbox(member, {
+              kind: "group-sync",
+              groupId,
+              groupName: title,
+              members: allMembers,
+              text: `${currentUsername} نے آپ کو "${title}" گروپ میں شامل کیا`,
+            });
+          }
+        }
+      }
+
+      function openGroupInfoModal() {
+        const chat = chatHistory[activeChat];
+        if (!chat || !chat.isGroup) return;
+        document.getElementById("grp-info-title").innerText =
+          `${chat.name} (${chat.members.length} ممبران)`;
+        const list = document.getElementById("grp-current-members-list");
+        list.innerHTML = chat.members
+          .map(
+            (m) => `
+          <div class="admin-user-row">
+            <strong style="color:var(--accent)">${m} ${m === currentUsername ? "(آپ)" : ""}</strong>
+            <span style="font-size:11.5px; color:var(--text-secondary)">${USER_PROFILES[m]?.bio || "ITMS Member"}</span>
+          </div>`,
+          )
+          .join("");
+        document.getElementById("group-info-modal").style.display = "flex";
+      }
+
+      async function addMoreMemberToActiveGroup() {
+        const chat = chatHistory[activeChat];
+        if (!chat || !chat.isGroup) return;
+        const inp = document.getElementById("add-more-grp-user");
+        const newU = inp.value
+          .trim()
+          .toLowerCase()
+          .replace(/[^a-z0-9_]/g, "");
+        if (!newU) return;
+        if (!chat.members.includes(newU)) {
+          chat.members.push(newU);
+          await saveHistory();
+          openGroupInfoModal();
+          selectChat(activeChat);
+          for (const member of chat.members) {
+            if (member !== currentUsername) {
+              await pushToUserInbox(member, {
+                kind: "group-sync",
+                groupId: activeChat,
+                groupName: chat.name,
+                members: chat.members,
+                text: `${currentUsername} نے ${newU} کو گروپ میں شامل کیا`,
+              });
+            }
+          }
+        }
+        inp.value = "";
       }
 
       function closeAllPopups() {
@@ -3037,6 +3358,9 @@
 
       function renderAvatarContent(username) {
         if (!username) return "?";
+        if (chatHistory[username]?.isGroup) {
+          return `<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>`;
+        }
         if (username === currentUsername) {
           return `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`;
         }
@@ -3214,7 +3538,6 @@
             req.onsuccess = () => {
               if (req.result && Object.keys(req.result).length > 0)
                 return resolve(req.result);
-              /* Auto-migrate old 'ameer' history to 'ameermuslim' */
               if (currentUsername === ADMIN_USERNAME) {
                 const legacyReq = store.get("history_ameer");
                 legacyReq.onsuccess = () => resolve(legacyReq.result || {});
@@ -3260,7 +3583,6 @@
             typeof data === "object" &&
             Object.keys(data).length > 0
           ) {
-            /* Migrate old admin key 'ameer' to 'ameermuslim' automatically */
             if (data.ameer) {
               if (!data[ADMIN_USERNAME]) data[ADMIN_USERNAME] = data.ameer;
               delete data.ameer;
@@ -3423,26 +3745,28 @@
         isPreviewMode = true;
         currentUsername = ADMIN_USERNAME;
         ensureSavedNotesChat();
-        chatHistory.ishaq = {
-          name: "ishaq",
+        chatHistory.grp_demo = {
+          name: "دوستوں کی محفل",
+          isGroup: true,
+          members: ["ameermuslim", "ishaq", "ali", "waseem"],
           msgs: [
             {
-              msgId: "d1",
+              msgId: "g1",
               type: "text",
               content:
-                "السلام علیکم امیر بھائی! 3D اینیمیشن اور وائس چینجر فیچر زبردست ہیں۔",
-              sender: "them",
-              ts: Date.now() - 60000,
-              reaction: "❤️",
+                "السلام علیکم سب دوستوں کو! اب گروپ چیٹ اور نئی لڑکی کی آواز بھی تیار ہے۔",
+              sender: "me",
+              senderName: "ameermuslim",
+              ts: Date.now() - 40000,
+              status: "seen",
             },
             {
-              msgId: "d2",
+              msgId: "g2",
               type: "text",
-              content:
-                "وعلیکم السلام! مائیک کے ساتھ نارمل/لڑکی/بچہ بٹن دبا کر وائس میسج آزمائیں۔",
-              sender: "me",
-              ts: Date.now() - 20000,
-              status: "seen",
+              content: "زبردست امیر بھائی! سب دوست ایک ہی گروپ میں آ گئے ہیں۔",
+              sender: "them",
+              senderName: "ishaq",
+              ts: Date.now() - 15000,
             },
           ],
         };
@@ -3451,7 +3775,7 @@
         document.getElementById("display-my-id").innerText = ADMIN_USERNAME;
         document.getElementById("admin-open-btn").style.display = "inline-flex";
         refreshAllAvatars();
-        selectChat("ishaq");
+        selectChat("grp_demo");
       }
 
       async function startApp() {
@@ -3545,13 +3869,52 @@
             processedIds.add(uniqueKey);
 
             const from = item.from;
-            if (item.kind === "msg") {
-              if (!chatHistory[from])
-                chatHistory[from] = { name: from, msgs: [], unread: 0 };
-              const isChatOpen = activeChat === from && !document.hidden;
+            if (item.kind === "group-sync") {
+              const gid = item.groupId;
+              if (!chatHistory[gid]) {
+                chatHistory[gid] = {
+                  name: item.groupName,
+                  isGroup: true,
+                  members: item.members || [],
+                  msgs: [],
+                  unread: 1,
+                };
+              } else {
+                chatHistory[gid].name = item.groupName;
+                chatHistory[gid].members =
+                  item.members || chatHistory[gid].members;
+              }
+              chatHistory[gid].msgs.push({
+                msgId: uniqueKey,
+                type: "text",
+                content: item.text,
+                sender: "them",
+                senderName: from,
+                ts: item.time || Date.now(),
+              });
+              updated = true;
+              playGlassChime();
+            } else if (item.kind === "msg") {
+              const chatKey = item.groupId || from;
+              if (!chatHistory[chatKey]) {
+                chatHistory[chatKey] = item.groupId
+                  ? {
+                      name: item.groupName || "Group",
+                      isGroup: true,
+                      members: item.members || [currentUsername, from],
+                      msgs: [],
+                      unread: 0,
+                    }
+                  : { name: from, msgs: [], unread: 0 };
+              }
+              if (item.groupId && item.members)
+                chatHistory[chatKey].members = item.members;
+
+              const isChatOpen = activeChat === chatKey && !document.hidden;
               if (!isChatOpen)
-                chatHistory[from].unread = (chatHistory[from].unread || 0) + 1;
-              chatHistory[from].msgs.push({
+                chatHistory[chatKey].unread =
+                  (chatHistory[chatKey].unread || 0) + 1;
+              chatHistory[chatKey].msgs.push({
                 msgId: uniqueKey,
                 type: item.type,
                 content: item.content,
@@ -3561,20 +3924,23 @@
                 viewOnce: item.viewOnce || false,
                 opened: false,
                 sender: "them",
+                senderName: from,
                 ts: item.time || Date.now(),
                 seenSent: isChatOpen,
               });
               updated = true;
               playGlassChime();
-              const receipt =
-                isChatOpen && privacyPrefs.readReceipts !== false
-                  ? "seen"
-                  : "delivered";
-              pushToUserInbox(from, {
-                kind: "receipt",
-                targetMsgId: uniqueKey,
-                status: receipt,
-              });
+              if (!item.groupId) {
+                const receipt =
+                  isChatOpen && privacyPrefs.readReceipts !== false
+                    ? "seen"
+                    : "delivered";
+                pushToUserInbox(from, {
+                  kind: "receipt",
+                  targetMsgId: uniqueKey,
+                  status: receipt,
+                });
+              }
             } else if (item.kind === "receipt") {
               const target = chatHistory[from]?.msgs?.find(
                 (m) => m.msgId === item.targetMsgId,
@@ -3584,7 +3950,8 @@
                 updated = true;
               }
             } else if (item.kind === "reaction") {
-              const target = chatHistory[from]?.msgs?.find(
+              const chatKey = item.groupId || from;
+              const target = chatHistory[chatKey]?.msgs?.find(
                 (m) => m.msgId === item.targetMsgId,
               );
               if (target) {
@@ -3592,7 +3959,8 @@
                 updated = true;
               }
             } else if (item.kind === "edit") {
-              const target = chatHistory[from]?.msgs?.find(
+              const chatKey = item.groupId || from;
+              const target = chatHistory[chatKey]?.msgs?.find(
                 (m) => m.msgId === item.targetMsgId,
               );
               if (target) {
@@ -3601,7 +3969,8 @@
                 updated = true;
               }
             } else if (item.kind === "del-all") {
-              const target = chatHistory[from]?.msgs?.find(
+              const chatKey = item.groupId || from;
+              const target = chatHistory[chatKey]?.msgs?.find(
                 (m) => m.msgId === item.targetMsgId,
               );
               if (target) {
@@ -3610,16 +3979,16 @@
                 target.content = "یہ میسج ڈیلیٹ کر دیا گیا ہے";
                 updated = true;
               }
-            } else if (item.kind === "typing" && activeChat === from) {
+            } else if (
+              item.kind === "typing" &&
+              activeChat === (item.groupId || from)
+            ) {
               const sub = document.getElementById("chat-subtitle");
-              sub.innerText = "typing...";
+              sub.innerText = item.groupId ? `${from} typing...` : "typing...";
               sub.style.color = "var(--success)";
               clearTimeout(typingResetTimer);
               typingResetTimer = setTimeout(() => {
-                sub.innerText =
-                  USER_PROFILES[from]?.bio ||
-                  "ITMS Messenger • ملکیت: امیر مسلم";
-                sub.style.color = "var(--text-secondary)";
+                if (activeChat) selectChatSubtitle(activeChat);
               }, 3200);
             } else if (item.kind === "call-offer") {
               incomingOfferData = item;
@@ -3671,6 +4040,25 @@
         return msgId;
       }
 
+      async function broadcastToActiveChat(payload) {
+        const chat = chatHistory[activeChat];
+        if (!chat) return;
+        if (chat.isGroup && Array.isArray(chat.members)) {
+          for (const m of chat.members) {
+            if (m !== currentUsername) {
+              await pushToUserInbox(m, {
+                ...payload,
+                groupId: activeChat,
+                groupName: chat.name,
+                members: chat.members,
+              });
+            }
+          }
+        } else if (activeChat !== currentUsername) {
+          await pushToUserInbox(activeChat, payload);
+        }
+      }
+
       function onMessageInputChange() {
         if (activeChat) {
           draftsMap[activeChat] = document.getElementById("msg-input").value;
@@ -3681,7 +4069,7 @@
         const now = Date.now();
         if (now - lastTypingSent > 2600) {
           lastTypingSent = now;
-          pushToUserInbox(activeChat, { kind: "typing" });
+          broadcastToActiveChat({ kind: "typing" });
         }
       }
 
@@ -3690,7 +4078,8 @@
         chatHistory[activeChat].unread = 0;
         if (
           privacyPrefs.readReceipts === false ||
-          activeChat === currentUsername
+          activeChat === currentUsername ||
+          chatHistory[activeChat].isGroup
         )
           return;
         let changed = false;
@@ -3745,7 +4134,7 @@
         await saveHistory();
         renderMessages();
         if (msgObj.msgId)
-          await pushToUserInbox(activeChat, {
+          await broadcastToActiveChat({
             kind: "reaction",
             targetMsgId: msgObj.msgId,
             emoji: msgObj.reaction,
@@ -3790,7 +4179,7 @@
           renderMessages();
           renderContacts();
           if (msgObj.msgId)
-            await pushToUserInbox(activeChat, {
+            await broadcastToActiveChat({
               kind: "edit",
               targetMsgId: msgObj.msgId,
               newText: msgObj.content,
@@ -3809,7 +4198,7 @@
         renderMessages();
         renderContacts();
         if (msgObj.msgId)
-          await pushToUserInbox(activeChat, {
+          await broadcastToActiveChat({
             kind: "del-all",
             targetMsgId: msgObj.msgId,
           });
@@ -3911,7 +4300,7 @@
               row.className = "admin-user-row";
               row.style.flexDirection = "column";
               row.style.alignItems = "flex-start";
-              row.innerHTML = `<small style="color:var(--accent)">${user} • ${formatTime(m.ts)}</small><div class="gulzar-bidi" style="font-size:13.5px">${m.type === "text" ? m.content : "میڈیا فائل"}</div>`;
+              row.innerHTML = `<small style="color:var(--accent)">${chat.name || user} • ${formatTime(m.ts)}</small><div class="gulzar-bidi" style="font-size:13.5px">${m.type === "text" ? m.content : "میڈیا فائل"}</div>`;
               list.appendChild(row);
             }
           });
@@ -4022,11 +4411,12 @@
           "==========================================",
           "ITMS Messenger — Chat Backup",
           "ملکیت: امیر مسلم",
-          `Chat With: ${activeChat}`,
+          `Chat With: ${chatHistory[activeChat].name || activeChat}`,
           "==========================================\n",
         ];
         (chatHistory[activeChat].msgs || []).forEach((m) => {
-          const who = m.sender === "me" ? currentUsername : activeChat;
+          const who =
+            m.sender === "me" ? currentUsername : m.senderName || activeChat;
           lines.push(
             `[${formatTime(m.ts)}] ${who}: ${m.type === "text" ? m.content : "[" + m.type + "]"}`,
           );
@@ -4036,7 +4426,7 @@
         });
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob);
-        a.download = `ITMS_Chat_${activeChat}.txt`;
+        a.download = `ITMS_Chat_${chatHistory[activeChat].name || activeChat}.txt`;
         a.click();
       }
 
@@ -4203,7 +4593,12 @@
       }
 
       async function startCall(withVideo) {
-        if (!activeChat || activeChat === currentUsername) return;
+        if (
+          !activeChat ||
+          activeChat === currentUsername ||
+          chatHistory[activeChat]?.isGroup
+        )
+          return;
         try {
           localStream = await navigator.mediaDevices.getUserMedia({
             video: withVideo,
@@ -4410,23 +4805,51 @@
         document.getElementById("target-username").value = "";
       }
 
+      function selectChatSubtitle(id) {
+        const chat = chatHistory[id];
+        const sub = document.getElementById("chat-subtitle");
+        if (id === currentUsername)
+          sub.innerText = "100% آف لائن اور محفوظ نوٹ پیڈ";
+        else if (chat?.isGroup)
+          sub.innerText = `گروپ (${chat.members.length} ممبران): ${chat.members.join(", ")}`;
+        else
+          sub.innerText =
+            USER_PROFILES[id]?.bio || "ITMS Messenger • ملکیت: امیر مسلم";
+        sub.style.color = "var(--text-secondary)";
+      }
+
       function selectChat(id) {
         if (chatHistory[id]?.lockPin) {
-          const entered = prompt(`${id} کی چیٹ لاک ہے، PIN درج کریں:`);
+          const entered = prompt(
+            `${chatHistory[id].name || id} کی چیٹ لاک ہے، PIN درج کریں:`,
+          );
           if (entered !== chatHistory[id].lockPin) return alert("غلط PIN!");
         }
         activeChat = id;
+        const chat = chatHistory[id];
         const isSelf = id === currentUsername;
+        const isGrp = Boolean(chat?.isGroup);
+
         document.getElementById("chat-with").innerText = isSelf
           ? "Saved Notes (ذاتی نوٹ پیڈ)"
-          : id;
-        document.getElementById("chat-subtitle").innerText = isSelf
-          ? "100% آف لائن اور محفوظ نوٹ پیڈ"
-          : USER_PROFILES[id]?.bio || "ITMS Messenger • ملکیت: امیر مسلم";
+          : chat?.name || id;
+        selectChatSubtitle(id);
+
         const av = document.getElementById("chat-avatar");
         av.style.display = "flex";
         av.innerHTML = renderAvatarContent(id);
+
         document.getElementById("call-btns").style.display = "flex";
+        document.getElementById("hdr-audio-call-btn").style.display = isGrp
+          ? "none"
+          : "inline-flex";
+        document.getElementById("hdr-video-call-btn").style.display = isGrp
+          ? "none"
+          : "inline-flex";
+        document.getElementById("menu-group-info-btn").style.display = isGrp
+          ? "flex"
+          : "none";
+
         document.getElementById("empty-chat-watermark").style.display = "none";
         document.getElementById("main-container").classList.add("chat-open");
         document.getElementById("msg-input").value = draftsMap[id] || "";
@@ -4459,6 +4882,7 @@
           msgId,
           replyTo: activeReplyQuote || null,
           sender: "me",
+          senderName: currentUsername,
           ts: now,
           status: activeChat === currentUsername ? "seen" : "sent",
         };
@@ -4469,7 +4893,7 @@
         renderContacts();
         if (activeChat !== currentUsername) {
           try {
-            await pushToUserInbox(activeChat, {
+            await broadcastToActiveChat({
               kind: "msg",
               msgId,
               replyTo: msgObj.replyTo,
@@ -4604,6 +5028,7 @@
 
         ids.forEach((id) => {
           const chat = chatHistory[id];
+          if (chatFilter === "groups" && !chat.isGroup) return;
           if (chatFilter === "unread" && !(chat.unread > 0)) return;
           if (chatFilter === "pinned" && !chat.pinned) return;
 
@@ -4611,17 +5036,23 @@
             chat.msgs && chat.msgs.length
               ? chat.msgs[chat.msgs.length - 1]
               : null;
-          let preview = "نیا رابطہ";
+          let preview = chat.isGroup
+            ? `${chat.members?.length || 0} ممبران`
+            : "نیا رابطہ";
           if (lastMsg) {
-            if (lastMsg.type === "text") preview = lastMsg.content;
+            const prefix =
+              chat.isGroup && lastMsg.sender === "them"
+                ? `${lastMsg.senderName}: `
+                : "";
+            if (lastMsg.type === "text") preview = prefix + lastMsg.content;
             else if (lastMsg.type === "audio")
-              preview = lastMsg.voiceFx
-                ? `وائس (${lastMsg.voiceFx})`
-                : "وائس میسج";
-            else if (lastMsg.viewOnce) preview = "View Once تصویر";
-            else if (lastMsg.type === "image") preview = "تصویر";
-            else if (lastMsg.type === "video") preview = "ویڈیو";
-            else preview = "فائل";
+              preview =
+                prefix +
+                (lastMsg.voiceFx ? `وائس (${lastMsg.voiceFx})` : "وائس میسج");
+            else if (lastMsg.viewOnce) preview = prefix + "View Once تصویر";
+            else if (lastMsg.type === "image") preview = prefix + "تصویر";
+            else if (lastMsg.type === "video") preview = prefix + "ویڈیو";
+            else preview = prefix + "فائل";
           }
 
           const titleLabel =
@@ -4649,6 +5080,7 @@
         const q = (document.getElementById("in-chat-search-input")?.value || "")
           .trim()
           .toLowerCase();
+        const isGroupChat = Boolean(chatHistory[activeChat]?.isGroup);
 
         (chatHistory[activeChat]?.msgs || []).forEach((m, idx) => {
           if (q && m.type === "text" && !m.content.toLowerCase().includes(q))
@@ -4662,6 +5094,10 @@
             (m.deleted ? " deleted-msg" : "");
           div.onclick = (e) => openReactionPicker(e, idx);
 
+          const senderTagHtml =
+            isGroupChat && m.sender === "them" && m.senderName
+              ? `<span class="group-sender-tag">${m.senderName}</span>`
+              : "";
           const tickHtml =
             m.sender === "me" && !m.deleted
               ? getTickSvg(m.status || "sent")
@@ -4682,30 +5118,30 @@
 
           if (m.viewOnce) {
             if (m.sender === "me") {
-              div.innerHTML = `${quoteHtml}<div class="view-once-pill">آپ نے View Once تصویر بھیجی</div>${footerTag}`;
+              div.innerHTML = `${senderTagHtml}${quoteHtml}<div class="view-once-pill">آپ نے View Once تصویر بھیجی</div>${footerTag}`;
             } else if (m.opened) {
-              div.innerHTML = `${quoteHtml}<div class="view-once-pill opened">یہ تصویر دیکھی جا چکی ہے</div>${footerTag}`;
+              div.innerHTML = `${senderTagHtml}${quoteHtml}<div class="view-once-pill opened">یہ تصویر دیکھی جا چکی ہے</div>${footerTag}`;
             } else {
-              div.innerHTML = `${quoteHtml}<div class="view-once-pill" onclick="event.stopPropagation(); openViewOncePhoto(${idx})">تصویر دیکھنے کے لیے کلک کریں</div>${footerTag}`;
+              div.innerHTML = `${senderTagHtml}${quoteHtml}<div class="view-once-pill" onclick="event.stopPropagation(); openViewOncePhoto(${idx})">تصویر دیکھنے کے لیے کلک کریں</div>${footerTag}`;
             }
           } else if (m.type === "text") {
-            div.innerHTML = `${quoteHtml}<span class="msg-body" dir="auto">${linkifySafe(m.content)}</span>${footerTag}`;
+            div.innerHTML = `${senderTagHtml}${quoteHtml}<span class="msg-body" dir="auto">${linkifySafe(m.content)}</span>${footerTag}`;
           } else if (m.type === "audio") {
             const audId = "aud_" + idx;
             const fxBadge = m.voiceFx
               ? `<div style="font-size:10.5px; color:var(--accent); font-weight:700; margin-bottom:2px">${m.voiceFx}</div>`
               : "";
-            div.innerHTML = `${quoteHtml}${fxBadge}
+            div.innerHTML = `${senderTagHtml}${quoteHtml}${fxBadge}
               <div class="voice-player-box" onclick="event.stopPropagation()">
                 <audio id="${audId}" controls playsinline preload="none" src="${m.content}" style="max-width:170px; height:32px"></audio>
                 <button class="voice-speed-btn" onclick="toggleVoiceSpeed(this, '${audId}')">1x</button>
               </div>${footerTag}`;
           } else if (m.type === "image") {
-            div.innerHTML = `${quoteHtml}<img src="${m.content}" alt="${m.fileName}" loading="lazy" style="max-width:100%; border-radius:12px"><a href="${m.content}" download="${m.fileName}" onclick="event.stopPropagation()" style="color:var(--accent); font-size:12px">ڈاؤن لوڈ</a>${footerTag}`;
+            div.innerHTML = `${senderTagHtml}${quoteHtml}<img src="${m.content}" alt="${m.fileName}" loading="lazy" style="max-width:100%; border-radius:12px"><a href="${m.content}" download="${m.fileName}" onclick="event.stopPropagation()" style="color:var(--accent); font-size:12px">ڈاؤن لوڈ</a>${footerTag}`;
           } else if (m.type === "video") {
-            div.innerHTML = `${quoteHtml}<video controls playsinline preload="none" src="${m.content}" style="max-width:230px; border-radius:12px"></video>${footerTag}`;
+            div.innerHTML = `${senderTagHtml}${quoteHtml}<video controls playsinline preload="none" src="${m.content}" style="max-width:230px; border-radius:12px"></video>${footerTag}`;
           } else {
-            div.innerHTML = `${quoteHtml}<a href="${m.content}" download="${m.fileName}" onclick="event.stopPropagation()" style="color:var(--accent)">${m.fileName}</a>${footerTag}`;
+            div.innerHTML = `${senderTagHtml}${quoteHtml}<a href="${m.content}" download="${m.fileName}" onclick="event.stopPropagation()" style="color:var(--accent)">${m.fileName}</a>${footerTag}`;
           }
           box.appendChild(div);
         });
