@@ -8,6 +8,8 @@
     />
     <title>ITMS Messenger — Ultra Lite &amp; 3D Liquid Glass</title>
 
+    <link rel="icon" type="image/png" href="./images/itms.png" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -3073,6 +3075,42 @@
       id="admin-modal"
       onclick="if (event.target === this) closeAdminPanel();"
     >
+      <!-- صرف مین ایڈمن (امیر مسلم) کے لیے کنٹرولز -->
+      <div id="main-admin-only-controls">
+        <div class="setting-section">
+          <h4>ڈائریکٹ واٹس ایپ لنک (لاگ ان اور سپورٹ بٹن)</h4>
+          <div style="display: flex; gap: 6px">
+            <input
+              type="text"
+              id="admin-wa-link-input"
+              placeholder="https://wa.me/923401711709"
+              style="margin: 0"
+            />
+            <button
+              onclick="saveAdminWhatsappLink()"
+              style="white-space: nowrap"
+            >
+              محفوظ کریں
+            </button>
+          </div>
+        </div>
+
+        <div class="setting-section">
+          <h4>تمام ممبران کے لیے اعلان (Global Banner)</h4>
+          <div style="display: flex; gap: 6px">
+            <input
+              type="text"
+              id="admin-announce-input"
+              placeholder="اعلان لکھیں..."
+              style="margin: 0"
+            />
+            <button onclick="publishAnnouncement()" style="white-space: nowrap">
+              نشر کریں
+            </button>
+          </div>
+        </div>
+      </div>
+
       <div class="modal-card ios-3d-glass-card">
         <div class="modal-header">
           <h3 style="color: var(--accent); font-size: 17px">
@@ -3259,6 +3297,12 @@
 
       const ADMIN_USERNAME = "ameermuslim";
       const ADMIN_DEFAULT_PASS = "1234";
+
+      const FIREBASE_SUBADMINS_URL = `${FIREBASE_BASE}/subAdmins.json`;
+      let SUB_ADMINS = JSON.parse(
+        localStorage.getItem("itms_subadmins_cache") || "{}",
+      );
+
       let SUPPORT_WA_URL =
         localStorage.getItem("itms_wa_url") || "https://wa.me/923401711709";
 
@@ -4560,9 +4604,15 @@
         document.getElementById("login-screen").style.display = "none";
         document.getElementById("app-wrapper").style.display = "flex";
         document.getElementById("display-my-id").innerText = rawUser;
-        if (rawUser === ADMIN_USERNAME)
+        // if (rawUser === ADMIN_USERNAME)
+        //   document.getElementById("admin-open-btn").style.display =
+        //     "inline-flex";
+
+        await syncSubAdminsFromCloud();
+        if (rawUser === ADMIN_USERNAME || SUB_ADMINS[rawUser]) {
           document.getElementById("admin-open-btn").style.display =
             "inline-flex";
+        }
 
         btn.disabled = false;
         statusEl.innerText = "";
@@ -5579,9 +5629,105 @@
         document.getElementById("call-modal").style.display = "none";
       }
 
+      // async function openAdminPanel() {
+      //   if (currentUsername !== ADMIN_USERNAME) return;
+      //   document.getElementById("admin-modal").style.display = "flex";
+      //   document.getElementById("admin-wa-link-input").value = SUPPORT_WA_URL;
+      //   await syncUsersFromCloud();
+      //   renderAdminUsers();
+      // }
+      // function closeAdminPanel() {
+      //   document.getElementById("admin-modal").style.display = "none";
+      // }
+
+      // async function publishAnnouncement() {
+      //   const txt = document
+      //     .getElementById("admin-announce-input")
+      //     .value.trim();
+      //   try {
+      //     await fetch(FIREBASE_ANNOUNCE_URL, {
+      //       method: "PUT",
+      //       headers: { "Content-Type": "application/json" },
+      //       body: JSON.stringify({ text: txt, time: Date.now() }),
+      //     });
+      //     alert(
+      //       txt
+      //         ? "اعلان تمام ممبران کو بھیج دیا گیا!"
+      //         : "اعلان ختم کر دیا گیا۔",
+      //     );
+      //   } catch (e) {}
+      // }
+
+      // function renderAdminUsers() {
+      //   const list = document.getElementById("admin-users-list");
+      //   list.innerHTML = "";
+      //   Object.keys(ALLOWED_USERS).forEach((u) => {
+      //     const row = document.createElement("div");
+      //     row.className = "admin-user-row";
+      //     row.innerHTML = `
+      //       <div><strong style="color:var(--accent)">${u}</strong> <span style="font-size:12px; color:var(--text-secondary)">(${ALLOWED_USERS[u]})</span></div>
+      //       <div style="display:flex; gap:5px">
+      //         <button class="glass-pill-btn" onclick="adminChangePass('${u}')">پاس ورڈ</button>
+      //         ${u !== ADMIN_USERNAME ? `<button class="glass-pill-btn" style="color:var(--danger)" onclick="adminRemoveUser('${u}')">ریموو</button>` : ""}
+      //       </div>`;
+      //     list.appendChild(row);
+      //   });
+      // }
+
+      // async function adminAddUser() {
+      //   const u = document
+      //     .getElementById("new-u-name")
+      //     .value.trim()
+      //     .toLowerCase()
+      //     .replace(/[^a-z0-9_]/g, "");
+      //   const p = document.getElementById("new-u-pass").value.trim();
+      //   if (!u || !p) return;
+      //   ALLOWED_USERS[u] = p;
+      //   document.getElementById("new-u-name").value = "";
+      //   document.getElementById("new-u-pass").value = "";
+      //   renderAdminUsers();
+      //   await saveUsersToCloud();
+      // }
+
+      // async function adminChangePass(u) {
+      //   const np = prompt(u + " کا نیا پاس ورڈ:", ALLOWED_USERS[u]);
+      //   if (np && np.trim()) {
+      //     ALLOWED_USERS[u] = np.trim();
+      //     renderAdminUsers();
+      //     await saveUsersToCloud();
+      //   }
+      // }
+
+      // async function adminRemoveUser(u) {
+      //   if (confirm("کیا آپ واقعی " + u + " کو ختم کرنا چاہتے ہیں؟")) {
+      //     delete ALLOWED_USERS[u];
+      //     renderAdminUsers();
+      //     await saveUsersToCloud();
+      //   }
+      // }
+
+      async function syncSubAdminsFromCloud() {
+        if (window.location.protocol === "file:") return;
+        try {
+          const res = await fetch(FIREBASE_SUBADMINS_URL);
+          const data = await res.json();
+          SUB_ADMINS = data && typeof data === "object" ? data : {};
+          localStorage.setItem(
+            "itms_subadmins_cache",
+            JSON.stringify(SUB_ADMINS),
+          );
+        } catch (e) {}
+      }
+
       async function openAdminPanel() {
-        if (currentUsername !== ADMIN_USERNAME) return;
+        await syncSubAdminsFromCloud();
+        const isMainAdmin = currentUsername === ADMIN_USERNAME;
+        const isSubAdmin = Boolean(SUB_ADMINS[currentUsername]);
+        if (!isMainAdmin && !isSubAdmin) return;
+
         document.getElementById("admin-modal").style.display = "flex";
+        document.getElementById("main-admin-only-controls").style.display =
+          isMainAdmin ? "block" : "none";
         document.getElementById("admin-wa-link-input").value = SUPPORT_WA_URL;
         await syncUsersFromCloud();
         renderAdminUsers();
@@ -5590,33 +5736,46 @@
         document.getElementById("admin-modal").style.display = "none";
       }
 
-      async function publishAnnouncement() {
-        const txt = document
-          .getElementById("admin-announce-input")
-          .value.trim();
+      async function toggleSubAdminRole(u) {
+        if (currentUsername !== ADMIN_USERNAME || u === ADMIN_USERNAME) return;
+        if (SUB_ADMINS[u]) delete SUB_ADMINS[u];
+        else SUB_ADMINS[u] = true;
+        localStorage.setItem(
+          "itms_subadmins_cache",
+          JSON.stringify(SUB_ADMINS),
+        );
+        renderAdminUsers();
         try {
-          await fetch(FIREBASE_ANNOUNCE_URL, {
+          await fetch(FIREBASE_SUBADMINS_URL, {
             method: "PUT",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ text: txt, time: Date.now() }),
+            body: JSON.stringify(SUB_ADMINS),
           });
-          alert(
-            txt
-              ? "اعلان تمام ممبران کو بھیج دیا گیا!"
-              : "اعلان ختم کر دیا گیا۔",
-          );
         } catch (e) {}
       }
 
       function renderAdminUsers() {
         const list = document.getElementById("admin-users-list");
         list.innerHTML = "";
+        const isMainAdmin = currentUsername === ADMIN_USERNAME;
+
+        if (!isMainAdmin) {
+          list.innerHTML = `<p style="font-size:12.5px; color:var(--text-secondary); text-align:center; padding:12px">آپ کو صرف نئے ممبرز ایڈ کرنے کا اختیار حاصل ہے۔</p>`;
+          return;
+        }
+
         Object.keys(ALLOWED_USERS).forEach((u) => {
+          const isSub = Boolean(SUB_ADMINS[u]);
           const row = document.createElement("div");
           row.className = "admin-user-row";
           row.innerHTML = `
-            <div><strong style="color:var(--accent)">${u}</strong> <span style="font-size:12px; color:var(--text-secondary)">(${ALLOWED_USERS[u]})</span></div>
-            <div style="display:flex; gap:5px">
+            <div>
+              <strong style="color:var(--accent)">${u}</strong>
+              ${isSub ? `<span style="font-size:10.5px; background:rgba(251,191,36,0.2); color:var(--warning); padding:1px 6px; border-radius:6px; margin-right:4px">Sub-Admin</span>` : ""}
+              <span style="font-size:12px; color:var(--text-secondary); display:block">پاس ورڈ: ${ALLOWED_USERS[u]}</span>
+            </div>
+            <div style="display:flex; gap:4px; flex-wrap:wrap; justify-content:flex-end">
+              ${u !== ADMIN_USERNAME ? `<button class="glass-pill-btn" style="color:var(--warning)" onclick="toggleSubAdminRole('${u}')">${isSub ? "ایڈمن ہٹائیں" : "ایڈمن بنائیں"}</button>` : ""}
               <button class="glass-pill-btn" onclick="adminChangePass('${u}')">پاس ورڈ</button>
               ${u !== ADMIN_USERNAME ? `<button class="glass-pill-btn" style="color:var(--danger)" onclick="adminRemoveUser('${u}')">ریموو</button>` : ""}
             </div>`;
@@ -5632,14 +5791,24 @@
           .replace(/[^a-z0-9_]/g, "");
         const p = document.getElementById("new-u-pass").value.trim();
         if (!u || !p) return;
+        await syncUsersFromCloud();
+        if (ALLOWED_USERS[u]) {
+          alert(
+            "یہ یوزر نیم پہلے سے موجود ہے! آپ پرانے ممبر کو تبدیل نہیں کر سکتے۔",
+          );
+          return;
+        }
         ALLOWED_USERS[u] = p;
         document.getElementById("new-u-name").value = "";
         document.getElementById("new-u-pass").value = "";
         renderAdminUsers();
         await saveUsersToCloud();
+        if (currentUsername !== ADMIN_USERNAME)
+          alert(`نیا ممبر (${u}) کامیابی سے ایڈ ہو گیا!`);
       }
 
       async function adminChangePass(u) {
+        if (currentUsername !== ADMIN_USERNAME) return;
         const np = prompt(u + " کا نیا پاس ورڈ:", ALLOWED_USERS[u]);
         if (np && np.trim()) {
           ALLOWED_USERS[u] = np.trim();
@@ -5649,8 +5818,10 @@
       }
 
       async function adminRemoveUser(u) {
+        if (currentUsername !== ADMIN_USERNAME) return;
         if (confirm("کیا آپ واقعی " + u + " کو ختم کرنا چاہتے ہیں؟")) {
           delete ALLOWED_USERS[u];
+          delete SUB_ADMINS[u];
           renderAdminUsers();
           await saveUsersToCloud();
         }
