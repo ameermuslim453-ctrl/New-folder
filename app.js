@@ -2615,4 +2615,21 @@ function toggleHeaderMoreMenu(e) {
     menu.style.setProperty("top", `${rect.bottom + 8}px`, "important");
     menu.style.setProperty("display", "flex", "important");
   }
-}
+}// Fix Login Card Autofill Glass Look & PWA Banner Translation
+const _finalApplyLang = applyLangUI;
+applyLangUI = function () {
+  _finalApplyLang();
+  const isEn = lang === "en";
+
+  const uInp = document.getElementById("my-username");
+  const pInp = document.getElementById("my-password");
+  if (uInp) uInp.placeholder = isEn ? "Username (e.g. ameermuslim)" : "یوزر نیم (مثلاً: ameermuslim)";
+  if (pInp) pInp.placeholder = isEn ? "Password" : "پاس ورڈ";
+
+  const pwaSpan = document.querySelector("#pwa-install-banner span");
+  if (pwaSpan) {
+    pwaSpan.innerText = isEn
+      ? "Install as a native mobile app (Ultra Low-Data)"
+      : "موبائل پر ایپ کی طرح انسٹال کریں (Ultra Low-Data)";
+  }
+};
