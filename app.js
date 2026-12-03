@@ -1,4 +1,3 @@
-{/* <script> */}
       const FIREBASE_BASE =
         "https://itms-chat-default-rtdb.asia-southeast1.firebasedatabase.app";
       const FIREBASE_USERS_URL = `${FIREBASE_BASE}/users.json`;
@@ -3044,4 +3043,3 @@
         });
         box.scrollTop = box.scrollHeight;
       }
-    {/* </script> */}
