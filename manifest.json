@@ -1,0 +1,22 @@
+{
+  "name": "ITMS Messenger — 3D Liquid Glass",
+  "short_name": "ITMS",
+  "description": "Ultra Low-Data 3D Liquid Glass Messenger by Ameer Muslim",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./images/itms.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./images/itms.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
